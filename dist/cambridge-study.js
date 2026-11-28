@@ -21728,6 +21728,248 @@ window.WORDHOP_CAMBRIDGE_STUDY={
           "will require considerable practice",
           "Living according to Stoicism requires substantial practice."
         ]
+      ],
+      "reading": [
+        [
+          16,
+          "Opening (passage start page)",
+          "Fat-related illness",
+          "Humans may develop these conditions; polar bears do not."
+        ],
+        [
+          16,
+          "Liu study (passage start page)",
+          "Comparison group",
+          "The comparison was between polar and brown bears, not two polar-bear groups."
+        ],
+        [
+          16,
+          "Liu study (passage start page)",
+          "Research priority",
+          "The date is supplied, but no claim of being first is made."
+        ],
+        [
+          16,
+          "Liu study (passage start page)",
+          "APoB",
+          "This gene helps reduce harmful cholesterol."
+        ],
+        [
+          16,
+          "Pregnancy (passage start page)",
+          "Winter fasting",
+          "Females use stored nutrients for roughly half a year."
+        ],
+        [
+          16,
+          "Bone study (passage start page)",
+          "Bone density",
+          "Emerging females showed no significant loss of density."
+        ],
+        [
+          16,
+          "Bone study (passage start page)",
+          "Human application",
+          "Understanding the mechanism could help bedridden people and astronauts."
+        ],
+        [
+          16,
+          "Conservation (passage start page)",
+          "Stereotype",
+          "People often regard bears as violent."
+        ],
+        [
+          16,
+          "GoGo (passage start page)",
+          "Branch",
+          "The branch functions as a tool."
+        ],
+        [
+          16,
+          "GoGo (passage start page)",
+          "Food",
+          "The target dislodged by the branch was meat."
+        ],
+        [
+          16,
+          "Wild bear (passage start page)",
+          "Platform",
+          "The bear was attempting to reach a photographer."
+        ],
+        [
+          16,
+          "Ames study (passage start page)",
+          "Play",
+          "Stacking and knocking objects down resembled a game."
+        ],
+        [
+          16,
+          "Emotions (passage start page)",
+          "Failed hunt",
+          "Striking snow or ice indicates possible frustration."
+        ],
+        [
+          20,
+          "A (passage start page)",
+          "Historical certainty",
+          "The origin of Egypt's pyramid design is certain despite wider debate."
+        ],
+        [
+          20,
+          "B (passage start page)",
+          "Tomb innovation",
+          "Imhotep replaced the conventional rectangular tomb with stacked stone levels."
+        ],
+        [
+          20,
+          "C (passage start page)",
+          "Structural difficulty",
+          "The huge weight required engineering solutions."
+        ],
+        [
+          20,
+          "D (passage start page)",
+          "Surrounding complex",
+          "The section describes the structures, wall and trench outside."
+        ],
+        [
+          20,
+          "E (passage start page)",
+          "Underground contents",
+          "The tunnels, chambers and stone vessels are inside the monument."
+        ],
+        [
+          20,
+          "F (passage start page)",
+          "Excavation",
+          "Despite looting, the remaining discoveries impressed archaeologists."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Architectural legacy",
+          "Later pyramid designers used this monument as their model."
+        ],
+        [
+          20,
+          "D (passage start page)",
+          "Scale",
+          "The surrounding complex is compared with an ancient city."
+        ],
+        [
+          20,
+          "D (passage start page)",
+          "Accommodation",
+          "The living quarters belonged to priests."
+        ],
+        [
+          20,
+          "D (passage start page)",
+          "Defences",
+          "A trench surrounded the wall."
+        ],
+        [
+          20,
+          "D (passage start page)",
+          "Entrance",
+          "Visitors needed to know where the genuine opening was located."
+        ],
+        [
+          20,
+          "B (passage start page)",
+          "Reign length",
+          "Historians disagree about how long Djoser ruled."
+        ],
+        [
+          20,
+          "F (passage start page)",
+          "Remaining valuables",
+          "Thieves overlooked a small number of his possessions."
+        ],
+        [
+          24,
+          "Opening (passage start page)",
+          "Occupational change",
+          "The statistics describe the extent of anticipated changes to work."
+        ],
+        [
+          24,
+          "Pachidi (passage start page)",
+          "Knowledge economy",
+          "Data-driven jobs are central to current workplace changes."
+        ],
+        [
+          24,
+          "Telecom case (passage start page)",
+          "Manipulation",
+          "Employees supplied inaccurate data to obtain desired outcomes."
+        ],
+        [
+          24,
+          "McGaughey (passage start page)",
+          "Labour policy",
+          "Historical evidence illustrates ways to manage employment transitions."
+        ],
+        [
+          24,
+          "Pachidi (passage start page)",
+          "Data",
+          "Information, rather than physical production, defines these jobs."
+        ],
+        [
+          24,
+          "Telecom case (passage start page)",
+          "Dependence",
+          "Workers increasingly rely on instructions from the algorithm."
+        ],
+        [
+          24,
+          "Telecom case (passage start page)",
+          "Human judgement",
+          "Instinct corresponds to intuition, which experimentation needs."
+        ],
+        [
+          24,
+          "AI transparency (passage start page)",
+          "Trust",
+          "Understanding decisions should increase confidence."
+        ],
+        [
+          24,
+          "Low (passage start page)",
+          "Job creation",
+          "He rejects the assumption that the number of jobs is fixed."
+        ],
+        [
+          24,
+          "Pachidi (passage start page)",
+          "AI appeal",
+          "She describes several benefits that attract businesses to algorithms."
+        ],
+        [
+          24,
+          "McGaughey (passage start page)",
+          "Historic parallels",
+          "He compares the next transformation with earlier industrial and corporate revolutions."
+        ],
+        [
+          24,
+          "Pachidi (passage start page)",
+          "Unresolved dilemmas",
+          "She urges understanding issues of expertise, boundaries and control."
+        ],
+        [
+          24,
+          "Low (passage start page)",
+          "Career stages",
+          "He expects retraining and varied employment across life."
+        ],
+        [
+          24,
+          "McGaughey (passage start page)",
+          "Employment policy",
+          "He argues for institutions that ensure access to adequately paid jobs."
+        ]
       ]
     },
     "listeningEvidenceProvenance": "Teacher-supplied Cambridge IELTS 16 Academic, printed audioscript pages 98–120 and official listening key pages 121, 123, 125, 127. Evidence phrases selected for ASR alignment; no timestamp or human-listening verification asserted.",
@@ -22194,7 +22436,8 @@ window.WORDHOP_CAMBRIDGE_STUDY={
         "phrase": "He set up this company when he finished his apprenticeship in 1926.",
         "manualVerified": false
       }
-    }
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-16-ielts-academic-reading-test-1/; navigation opens passage start rather than verified exact page."
   },
   "16-2": {
     "vocabulary": {
@@ -22829,6 +23072,248 @@ window.WORDHOP_CAMBRIDGE_STUDY={
           "they made it a habit",
           "The participants continued to attend classes regularly, making exercise a habit."
         ]
+      ],
+      "reading": [
+        [
+          38,
+          "Opening (passage start page)",
+          "Southern counties",
+          "Most figures are concentrated in southern chalk country."
+        ],
+        [
+          38,
+          "Opening (passage start page)",
+          "Figure types",
+          "Types are listed, but their relative numbers are not given."
+        ],
+        [
+          38,
+          "Dating (passage start page)",
+          "Revised age",
+          "Recent testing indicates an older origin than previously believed."
+        ],
+        [
+          38,
+          "Long Man (passage start page)",
+          "Disagreement",
+          "Historians propose incompatible dates and origins."
+        ],
+        [
+          38,
+          "Construction (passage start page)",
+          "Exposed chalk",
+          "Grass was removed; chalk was already underneath."
+        ],
+        [
+          38,
+          "Maintenance (passage start page)",
+          "Lost figures",
+          "Figures disappeared when communities stopped clearing grass."
+        ],
+        [
+          38,
+          "Maintenance (passage start page)",
+          "Changing outlines",
+          "Repeated cutting in different places altered some outlines."
+        ],
+        [
+          38,
+          "White Horse description (passage start page)",
+          "Fame",
+          "The text calls it famous but does not attribute that to size."
+        ],
+        [
+          38,
+          "Location (passage start page)",
+          "Ancient track",
+          "The nearby prehistoric route is the Ridgeway."
+        ],
+        [
+          38,
+          "Historical record (passage start page)",
+          "Abbey records",
+          "The earliest reference occurs in documents from Abingdon."
+        ],
+        [
+          38,
+          "OSL dating (passage start page)",
+          "Sample material",
+          "The test used soil from layers of the figure."
+        ],
+        [
+          38,
+          "Epona (passage start page)",
+          "Goddess",
+          "Her associations include horses and fertility."
+        ],
+        [
+          38,
+          "Welsh mythology (passage start page)",
+          "Goddess",
+          "Rhiannon is suggested as a possible identity."
+        ],
+        [
+          42,
+          "Opening (passage start page)",
+          "Longevity",
+          "Microbes existed before animals and will outlive humans."
+        ],
+        [
+          42,
+          "Microbiome (passage start page)",
+          "Cell counts",
+          "Microbial cells outnumber human cells in the average person."
+        ],
+        [
+          42,
+          "Microbe history (passage start page)",
+          "Microscope",
+          "The paragraph explains how Leeuwenhoek first observed microbes."
+        ],
+        [
+          42,
+          "Tolerance (passage start page)",
+          "Disease",
+          "Only a small fraction cause illness."
+        ],
+        [
+          42,
+          "Symbiosis (passage start page)",
+          "Mutual relationship",
+          "Partnership captures the interaction better than enemy or friend."
+        ],
+        [
+          42,
+          "Microbial balance (passage start page)",
+          "Diet",
+          "Poor nutrition corresponds to low-fibre diets."
+        ],
+        [
+          42,
+          "Microbial balance (passage start page)",
+          "Hygiene",
+          "Excessive cleanliness can disrupt bacterial balance."
+        ],
+        [
+          42,
+          "Research findings (passage start page)",
+          "Detergents",
+          "Antibacterial cleaning may destroy protective microbes."
+        ],
+        [
+          42,
+          "Research findings (passage start page)",
+          "Pets",
+          "Exposure to diverse bacteria may protect children against allergies."
+        ],
+        [
+          42,
+          "Case studies (passage start page)",
+          "Quantity",
+          "The reviewer does not say there are too many examples."
+        ],
+        [
+          42,
+          "Case studies (passage start page)",
+          "Squid",
+          "The reviewer identifies this as a potentially unappealing example."
+        ],
+        [
+          42,
+          "Dengue (passage start page)",
+          "Results",
+          "An intervention is described without a measured success rate."
+        ],
+        [
+          42,
+          "Hospital wards (passage start page)",
+          "Future proposal",
+          "Microbe-coated wards are imagined, not reported as already implemented."
+        ],
+        [
+          47,
+          "Opening (passage start page)",
+          "Common assumption",
+          "Wisdom is not restricted to a rare group of people."
+        ],
+        [
+          47,
+          "Grossmann (passage start page)",
+          "Context",
+          "Situational influences are stronger than previously thought."
+        ],
+        [
+          47,
+          "Grossmann (passage start page)",
+          "Circumstances",
+          "Wisdom varies with the situation."
+        ],
+        [
+          47,
+          "Perspective-taking (passage start page)",
+          "Strategy",
+          "Adopting a detached viewpoint can improve reasoning."
+        ],
+        [
+          47,
+          "Framework (passage start page)",
+          "Intellectual humility",
+          "Modesty means recognising limits to one's knowledge."
+        ],
+        [
+          47,
+          "Framework (passage start page)",
+          "Other viewpoints",
+          "Opinions may differ and need consideration."
+        ],
+        [
+          47,
+          "Framework (passage start page)",
+          "Big picture",
+          "A broad view extends beyond the immediate problem."
+        ],
+        [
+          47,
+          "Perspective-taking (passage start page)",
+          "Detachment",
+          "Objectivity corresponds to avoiding an exclusively personal perspective."
+        ],
+        [
+          47,
+          "Perspective-taking (passage start page)",
+          "Moral ideals",
+          "Fairness is among the moral considerations encouraged."
+        ],
+        [
+          47,
+          "Student study (passage start page)",
+          "Assignment",
+          "Participants were assigned perspectives rather than choosing them."
+        ],
+        [
+          47,
+          "Couples study (passage start page)",
+          "Awareness",
+          "The instructions do not establish what participants knew about the research aim."
+        ],
+        [
+          47,
+          "Couples study (passage start page)",
+          "Relationship duration",
+          "Long-term relationships are described, but duration effects are not assessed."
+        ],
+        [
+          47,
+          "Both experiments (passage start page)",
+          "Outsider viewpoint",
+          "Detached participants showed stronger wisdom-related reasoning."
+        ],
+        [
+          47,
+          "Final discussion (passage start page)",
+          "Intelligence",
+          "The measured relationship between intelligence and wisdom is weak."
+        ]
       ]
     },
     "listeningEvidenceProvenance": "Teacher-supplied Cambridge IELTS 16 Academic, printed audioscript pages 98–120 and official listening key pages 121, 123, 125, 127. Evidence phrases selected for ASR alignment; no timestamp or human-listening verification asserted.",
@@ -23286,7 +23771,8 @@ window.WORDHOP_CAMBRIDGE_STUDY={
       "3": "515503bd20652970180bb70e5f70ff6fc10fe56b28e1b440cc54c935ed4c4b03",
       "4": "3d43c1b1078d6e49f625d9820fdaef271d9ce7568f1d3cf6f2833bb2267e866b"
     },
-    "cueProvenance": "Faster-Whisper base.en source audit run 46115682932 / artifact 15251602725. Compared decoded timed dialogue to official CAM16 audioscript and answer key; all 16 media hashes and container durations verified. Replay windows are approximate and not human listening-verified. Missing ASR passages retain full-section fallback."
+    "cueProvenance": "Faster-Whisper base.en source audit run 46115682932 / artifact 15251602725. Compared decoded timed dialogue to official CAM16 audioscript and answer key; all 16 media hashes and container durations verified. Replay windows are approximate and not human listening-verified. Missing ASR passages retain full-section fallback.",
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-16-ielts-academic-reading-test-2/; navigation opens passage start rather than verified exact page."
   },
   "16-3": {
     "vocabulary": {
@@ -23956,6 +24442,248 @@ window.WORDHOP_CAMBRIDGE_STUDY={
           "watching over sheep",
           "People knitted while tending sheep."
         ]
+      ],
+      "reading": [
+        [
+          61,
+          "Opening (passage start page)",
+          "Transfer of knowledge",
+          "Romans learned from Greeks and Egyptians, not the reverse."
+        ],
+        [
+          61,
+          "Construction (passage start page)",
+          "Mortise and tenon",
+          "The joining technique is described without a stated skill requirement."
+        ],
+        [
+          61,
+          "Construction (passage start page)",
+          "Sequence",
+          "The later method began with the frame, not the hull."
+        ],
+        [
+          61,
+          "Warships (passage start page)",
+          "Mare Nostrum",
+          "Roman naval dominance explains the name."
+        ],
+        [
+          61,
+          "Trireme (passage start page)",
+          "Rowers",
+          "Most rowers were citizens enlisted in the military."
+        ],
+        [
+          61,
+          "Warships (passage start page)",
+          "Design",
+          "A lightweight structure enabled speed."
+        ],
+        [
+          61,
+          "Warships (passage start page)",
+          "Ram",
+          "The ram was made of bronze."
+        ],
+        [
+          61,
+          "Trireme (passage start page)",
+          "Arrangement",
+          "Rowers occupied three levels."
+        ],
+        [
+          61,
+          "Merchant ships (passage start page)",
+          "Shape",
+          "Their broad, deep hull differs from a warship's."
+        ],
+        [
+          61,
+          "Merchant ships (passage start page)",
+          "Sails",
+          "A triangular sail supplemented square sails."
+        ],
+        [
+          61,
+          "Rowing (passage start page)",
+          "Coordination",
+          "Music provided the timing for the rowers."
+        ],
+        [
+          61,
+          "Cargo (passage start page)",
+          "Agricultural goods",
+          "Grain is the agricultural example."
+        ],
+        [
+          61,
+          "Ports (passage start page)",
+          "Docking",
+          "Towboats pulled arriving ships to the quay."
+        ],
+        [
+          65,
+          "D (passage start page)",
+          "Discovered objects",
+          "Hunting and travel items are catalogued in this section."
+        ],
+        [
+          65,
+          "C (passage start page)",
+          "Survey site",
+          "The team selected stationary ice patches rather than moving glaciers."
+        ],
+        [
+          65,
+          "F (passage start page)",
+          "Harvest failure",
+          "Cold weather may have damaged crops and increased reliance on hunting."
+        ],
+        [
+          65,
+          "H (passage start page)",
+          "Missing periods",
+          "Researchers suggest decay or remaining ice may explain missing artefacts."
+        ],
+        [
+          65,
+          "G (passage start page)",
+          "Trade expansion",
+          "Growing markets increased demand for animal products."
+        ],
+        [
+          65,
+          "B (passage start page)",
+          "Urgent fieldwork",
+          "Thawing leaves fragile items exposed to deterioration."
+        ],
+        [
+          65,
+          "B (passage start page)",
+          "Decay",
+          "Microorganisms break down unprotected organic material."
+        ],
+        [
+          65,
+          "C (passage start page)",
+          "Hunting",
+          "Reindeer gathered on the ice patches."
+        ],
+        [
+          65,
+          "C (passage start page)",
+          "Summer conditions",
+          "Reindeer sought relief from biting insects."
+        ],
+        [
+          65,
+          "F (passage start page)",
+          "Unexpected hunting",
+          "Artefacts show activity even during severe cold."
+        ],
+        [
+          65,
+          "E/H (passage start page)",
+          "Sparse periods",
+          "Certain periods produced very few surviving objects."
+        ],
+        [
+          65,
+          "G (passage start page)",
+          "Commercial demand",
+          "Hides and antlers were needed in expanding markets."
+        ],
+        [
+          65,
+          "G (passage start page)",
+          "Land routes",
+          "Mountain passes show goods also travelled overland."
+        ],
+        [
+          69,
+          "A (passage start page)",
+          "Discovery",
+          "The text does not report other scientists' reactions."
+        ],
+        [
+          69,
+          "D (passage start page)",
+          "Production target",
+          "Climate change threatens the projected doubling of yields."
+        ],
+        [
+          69,
+          "D (passage start page)",
+          "Heat sensitivity",
+          "Wheat and rice are vulnerable to high temperatures."
+        ],
+        [
+          69,
+          "D (passage start page)",
+          "Crop resilience",
+          "The research concerns heat tolerance; reduced water needs are not established."
+        ],
+        [
+          69,
+          "E (passage start page)",
+          "Shade response",
+          "Shade deactivates the molecules, accelerating growth."
+        ],
+        [
+          69,
+          "E/F (passage start page)",
+          "Reaction speed",
+          "Light-driven changes are rapid; night-time changes occur more slowly."
+        ],
+        [
+          69,
+          "H (passage start page)",
+          "Applications",
+          "Applied plant biologists could transfer the findings to agriculture."
+        ],
+        [
+          69,
+          "D (passage start page)",
+          "Benefits",
+          "The findings may help develop heat-resilient crops."
+        ],
+        [
+          69,
+          "G (passage start page)",
+          "Traditional rhyme",
+          "Temperature responses explain the oak-and-ash weather saying."
+        ],
+        [
+          69,
+          "C (passage start page)",
+          "Traditional forecasting",
+          "Farmers used plant behaviour to predict harvest and weather."
+        ],
+        [
+          69,
+          "A (passage start page)",
+          "Publication",
+          "The findings appeared in the journal Science."
+        ],
+        [
+          69,
+          "G (passage start page)",
+          "Early flowering",
+          "A warm winter can cause early flowering."
+        ],
+        [
+          69,
+          "G (passage start page)",
+          "Seasonal prediction",
+          "Oak leafing first suggests a hotter summer."
+        ],
+        [
+          69,
+          "H (passage start page)",
+          "Model organism",
+          "Experiments used the mustard plant Arabidopsis."
+        ]
       ]
     },
     "listeningEvidenceProvenance": "Teacher-supplied Cambridge IELTS 16 Academic, printed audioscript pages 98–120 and official listening key pages 121, 123, 125, 127. Evidence phrases selected for ASR alignment; no timestamp or human-listening verification asserted.",
@@ -24413,7 +25141,8 @@ window.WORDHOP_CAMBRIDGE_STUDY={
       "3": "837565c269e68ff750a44d99ec509ac18b7d78d3f7d7c0159296af9df03d54a1",
       "4": "07175f23a84de4ddb8a5ac67a78c6c7911fa0ecac841b1ea180344f9ee21df41"
     },
-    "cueProvenance": "Faster-Whisper base.en source audit run 46115682932 / artifact 15251602725. Compared decoded timed dialogue to official CAM16 audioscript and answer key; all 16 media hashes and container durations verified. Replay windows are approximate and not human listening-verified. Missing ASR passages retain full-section fallback."
+    "cueProvenance": "Faster-Whisper base.en source audit run 46115682932 / artifact 15251602725. Compared decoded timed dialogue to official CAM16 audioscript and answer key; all 16 media hashes and container durations verified. Replay windows are approximate and not human listening-verified. Missing ASR passages retain full-section fallback.",
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-16-ielts-academic-reading-test-3/; navigation opens passage start rather than verified exact page."
   },
   "16-4": {
     "vocabulary": {
@@ -25078,6 +25807,248 @@ window.WORDHOP_CAMBRIDGE_STUDY={
           "the forest that had once covered all the island",
           "Deforestation for agriculture was probably the main cause of extinction."
         ]
+      ],
+      "reading": [
+        [
+          82,
+          "Persian method (passage start page)",
+          "Alignment",
+          "Posts placed in a straight line marked the intended tunnel route."
+        ],
+        [
+          82,
+          "Persian method (passage start page)",
+          "Water outlet",
+          "The tunnel supplied water to a canal."
+        ],
+        [
+          82,
+          "Persian method (passage start page)",
+          "Vertical shafts",
+          "The shafts allowed fresh air into the work area."
+        ],
+        [
+          82,
+          "Roman qanats (passage start page)",
+          "Shaft covering",
+          "Wood or stone was used for a lid."
+        ],
+        [
+          82,
+          "Roman qanats (passage start page)",
+          "Plumb line",
+          "A suspended weight checked vertical alignment."
+        ],
+        [
+          82,
+          "Roman qanats (passage start page)",
+          "Access",
+          "Handholds and footholds enabled climbing."
+        ],
+        [
+          82,
+          "Counter-excavation (passage start page)",
+          "Alternative method",
+          "It was used where qanats were unsuitable, not as a complete replacement."
+        ],
+        [
+          82,
+          "Counter-excavation (passage start page)",
+          "Worker experience",
+          "Technical knowledge was required, but individual experience is not specified."
+        ],
+        [
+          82,
+          "Saldae (passage start page)",
+          "Inscription",
+          "The account was carved on the tunnel, not recorded in a book."
+        ],
+        [
+          82,
+          "Saldae (passage start page)",
+          "Misalignment",
+          "The two teams failed to meet and needed a connecting passage."
+        ],
+        [
+          82,
+          "Mining (passage start page)",
+          "Dolaucothi",
+          "The mineral extracted was gold."
+        ],
+        [
+          82,
+          "Inscriptions (passage start page)",
+          "Names",
+          "The architect could be named alongside the patron."
+        ],
+        [
+          82,
+          "Çevlik (passage start page)",
+          "Flood diversion",
+          "The tunnel protected the harbour from floodwater."
+        ],
+        [
+          86,
+          "Opening (passage start page)",
+          "Hidden transformation",
+          "Everyday screen use is changing the reading circuit without our awareness."
+        ],
+        [
+          86,
+          "Turkle (passage start page)",
+          "Innovation",
+          "She warns against overlooking capacities lost during innovation."
+        ],
+        [
+          86,
+          "Reading circuit (passage start page)",
+          "Adaptation",
+          "The brain's reading circuitry adapts to its environment."
+        ],
+        [
+          86,
+          "Edmundson (passage start page)",
+          "Reading choices",
+          "Impatience encourages students to choose less demanding texts."
+        ],
+        [
+          86,
+          "Screen studies (passage start page)",
+          "Concerning trends",
+          "The research reports worrying patterns in reading behaviour."
+        ],
+        [
+          86,
+          "Mangen (passage start page)",
+          "Comprehension",
+          "The questions assessed how thoroughly readers understood the story."
+        ],
+        [
+          86,
+          "Mangen (passage start page)",
+          "Sequence recall",
+          "Screen readers found the sequence harder to reconstruct."
+        ],
+        [
+          86,
+          "Liu (passage start page)",
+          "Skimming",
+          "Readers select isolated words and phrases."
+        ],
+        [
+          86,
+          "Liu (passage start page)",
+          "Depth of reading",
+          "Skimming leaves little time to grasp emotional complexity."
+        ],
+        [
+          86,
+          "Deep reading (passage start page)",
+          "Content choices",
+          "Reading media influence what people choose to read."
+        ],
+        [
+          86,
+          "Age groups (passage start page)",
+          "Equal impact",
+          "The writer says the decline affects everyone, not one group more."
+        ],
+        [
+          86,
+          "Misinformation (passage start page)",
+          "Susceptibility",
+          "Greater vulnerability is discussed, not a measured increase in false information."
+        ],
+        [
+          86,
+          "Conclusion (passage start page)",
+          "Remedies",
+          "The writer says science and technology can still address the changes."
+        ],
+        [
+          90,
+          "A (passage start page)",
+          "Forecasting",
+          "AI's predictive advantage is contrasted with human distrust."
+        ],
+        [
+          90,
+          "B (passage start page)",
+          "Public rejection",
+          "The example shows reluctance to accept an AI innovation."
+        ],
+        [
+          90,
+          "C (passage start page)",
+          "Trust",
+          "Familiarity with humans and uncertainty about AI explain differing trust."
+        ],
+        [
+          90,
+          "D (passage start page)",
+          "Polarisation",
+          "Exposure to AI stories intensifies already divergent opinions."
+        ],
+        [
+          90,
+          "E (passage start page)",
+          "Transparency",
+          "Greater familiarity and openness could improve confidence."
+        ],
+        [
+          90,
+          "F (passage start page)",
+          "User control",
+          "Allowing users to adjust algorithms increases willingness to use them."
+        ],
+        [
+          90,
+          "A (passage start page)",
+          "Problem",
+          "The author highlights the paradox of accurate AI and low public confidence."
+        ],
+        [
+          90,
+          "C (passage start page)",
+          "Complexity",
+          "Difficulty understanding AI creates anxiety and a sense of lost control."
+        ],
+        [
+          90,
+          "C (passage start page)",
+          "Media coverage",
+          "Disproportionate coverage of failures encourages distrust."
+        ],
+        [
+          90,
+          "D (passage start page)",
+          "Existing attitudes",
+          "Films strengthened existing views rather than reversing them."
+        ],
+        [
+          90,
+          "D (passage start page)",
+          "Future portrayal",
+          "No prediction of increasingly favourable portrayals is made."
+        ],
+        [
+          90,
+          "D (passage start page)",
+          "Disadvantage",
+          "Rejecting useful AI could leave people worse off."
+        ],
+        [
+          90,
+          "E (passage start page)",
+          "Experience",
+          "Prior experience can substantially improve attitudes."
+        ],
+        [
+          90,
+          "F (passage start page)",
+          "Participation",
+          "Giving users some responsibility increases acceptance."
+        ]
       ]
     },
     "listeningEvidenceProvenance": "Teacher-supplied Cambridge IELTS 16 Academic, printed audioscript pages 98–120 and official listening key pages 121, 123, 125, 127. Evidence phrases selected for ASR alignment; no timestamp or human-listening verification asserted.",
@@ -25551,7 +26522,8 @@ window.WORDHOP_CAMBRIDGE_STUDY={
         "phrase": "I can't quite work out why it hasn't been an instant success like some of the others. It's a shame, really.",
         "manualVerified": false
       }
-    }
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-16-ielts-academic-reading-test-4/; navigation opens passage start rather than verified exact page."
   },
   "21-1": {
     "vocabulary": {
