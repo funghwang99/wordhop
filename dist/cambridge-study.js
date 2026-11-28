@@ -41820,7 +41820,252 @@ window.WORDHOP_CAMBRIDGE_STUDY={
         "phrase": "Have dinner in the house or garden, rather than eating out.",
         "manualVerified": false
       }
-    }
+    },
+    "review": {
+      "reading": [
+        [
+          16,
+          "Opening (passage start page)",
+          "Murray's earlier reputation",
+          "Five years earlier he was considered an outsider, not an expected world champion."
+        ],
+        [
+          16,
+          "Murray's modifications (passage start page)",
+          "String change",
+          "The coaching change attracted attention; the string change largely escaped notice."
+        ],
+        [
+          16,
+          "Customisation (passage start page)",
+          "Professional stringers",
+          "Customised rackets are discussed, but the number of players travelling with a stringer is unspecified."
+        ],
+        [
+          16,
+          "Bryan brothers (passage start page)",
+          "Racket weight",
+          "Their rackets are heavier, rather than lighter, than average."
+        ],
+        [
+          16,
+          "History (passage start page)",
+          "Fischer's racket",
+          "Fischer used the design, but the passage does not establish who invented it."
+        ],
+        [
+          16,
+          "String adjustments (passage start page)",
+          "Climate",
+          "Climatic conditions include weather, so the statement agrees with the passage."
+        ],
+        [
+          16,
+          "Frame adjustments (passage start page)",
+          "Sampras",
+          "The added weight was credited with improving his serving power."
+        ],
+        [
+          16,
+          "Bryan brothers (passage start page)",
+          "Surface finish",
+          "The brothers experimented with different paints."
+        ],
+        [
+          16,
+          "History (passage start page)",
+          "Spaghetti strings",
+          "Excessive topspin was the reason the design was prohibited."
+        ],
+        [
+          16,
+          "History (passage start page)",
+          "Importance",
+          "Racket modification is compared with nutrition and training."
+        ],
+        [
+          16,
+          "String materials (passage start page)",
+          "Natural gut",
+          "The animal material specified is intestinal tissue."
+        ],
+        [
+          16,
+          "Frame adjustments (passage start page)",
+          "Sampras",
+          "Lead weights are the metal additions described."
+        ],
+        [
+          16,
+          "Handle adjustments (passage start page)",
+          "Oliveira",
+          "He replaced the original grips with thinner ones."
+        ],
+        [
+          20,
+          "D (passage start page)",
+          "Denial",
+          "The paragraph includes an example of a party rejecting accusations of piracy."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Roman campaign",
+          "This paragraph describes how Pompey's campaign overcame piracy."
+        ],
+        [
+          20,
+          "C (passage start page)",
+          "State interests",
+          "States sometimes employed pirates for their own military purposes."
+        ],
+        [
+          20,
+          "A (passage start page)",
+          "Popular image",
+          "The introduction contrasts the modern stereotype with ancient Mediterranean piracy."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Rehabilitation",
+          "Former pirates were offered a new livelihood on agricultural land."
+        ],
+        [
+          20,
+          "B (passage start page)",
+          "Navigation",
+          "Ancient vessels generally followed coastal routes."
+        ],
+        [
+          20,
+          "B (passage start page)",
+          "Local knowledge",
+          "Familiarity with the coastline helped pirates evade pursuing authorities."
+        ],
+        [
+          20,
+          "B (passage start page)",
+          "Livelihood",
+          "People in rugged coastal regions depended heavily on marine resources."
+        ],
+        [
+          20,
+          "Greek piracy (passage start page)",
+          "Officials",
+          "The author describes prominent Greek individuals participating in piracy."
+        ],
+        [
+          20,
+          "Greek piracy (passage start page)",
+          "Literature",
+          "Ancient Greek literary works portray piracy favourably."
+        ],
+        [
+          20,
+          "Roman piracy (passage start page)",
+          "Food supply",
+          "Raids on Rome's grain shipments threatened essential supplies."
+        ],
+        [
+          20,
+          "Roman piracy (passage start page)",
+          "Response",
+          "The attacks led to demands that the offenders be punished."
+        ],
+        [
+          20,
+          "Roman piracy (passage start page)",
+          "Captives",
+          "A ransom was demanded in exchange for releasing captured officials."
+        ],
+        [
+          25,
+          "Opening (passage start page)",
+          "Motivations",
+          "Several motives are distinguished, including advantage and maintaining relationships."
+        ],
+        [
+          25,
+          "Technology (passage start page)",
+          "Potential remedy",
+          "The same communication mechanisms that spread falsehoods could help correct them."
+        ],
+        [
+          25,
+          "Three observations (passage start page)",
+          "Organisation",
+          "The paragraph sets out three issues requiring present-day attention."
+        ],
+        [
+          25,
+          "Regulation (passage start page)",
+          "FDA example",
+          "Monitoring and reporting do not necessarily prevent misleading material from being broadcast."
+        ],
+        [
+          25,
+          "Cognitive processing (passage start page)",
+          "Exposure",
+          "The author says encountering inaccurate information is routine."
+        ],
+        [
+          25,
+          "Descartes and Spinoza (passage start page)",
+          "Contrasting theories",
+          "The two philosophers disagreed about the order of acceptance and verification."
+        ],
+        [
+          25,
+          "Spinoza (passage start page)",
+          "Verification",
+          "Checking information occurs through a separate cognitive process."
+        ],
+        [
+          25,
+          "Modern research (passage start page)",
+          "Empirical support",
+          "Subsequent experiments support Spinoza's account."
+        ],
+        [
+          25,
+          "Modern research (passage start page)",
+          "Duration",
+          "Initial belief may last only momentarily."
+        ],
+        [
+          25,
+          "Modern research (passage start page)",
+          "Brain regions",
+          "Scepticism and initial processing involve different brain areas."
+        ],
+        [
+          25,
+          "Correction campaigns (passage start page)",
+          "Comprehension",
+          "A persuasive correction must be understandable to its audience."
+        ],
+        [
+          25,
+          "Media literacy (passage start page)",
+          "Primary education",
+          "Early education is recommended, but opposition to it is not mentioned."
+        ],
+        [
+          25,
+          "Conclusion (passage start page)",
+          "Timescale",
+          "The author describes the task as long and difficult, rather than quick."
+        ],
+        [
+          25,
+          "Conclusion (passage start page)",
+          "Future action",
+          "The writer calls for ongoing coordination, without making the specific additional claim in the question."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-19-ielts-academic-reading-test-1/; navigation opens passage start rather than verified exact page."
   },
   "19-2": {
     "vocabulary": {
@@ -42777,7 +43022,252 @@ window.WORDHOP_CAMBRIDGE_STUDY={
       "3": "c47269f3440909a6593054715608fdaf84b54ae15c9ec4eed97c05f0650cc559",
       "4": "8c74685a1840468af83d984c243abc5f18b4bed714a0efc10ef018dd5d20e4e0"
     },
-    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251564796; compared word-level transcript with supplied CAM19 printed audioscripts pp99–119, question options and listening keys pp120/122/124/126. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled."
+    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251564796; compared word-level transcript with supplied CAM19 printed audioscripts pp99–119, question options and listening keys pp120/122/124/126. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled.",
+    "review": {
+      "reading": [
+        [
+          39,
+          "Steam power (passage start page)",
+          "Engine mechanism",
+          "The piston drives the gear mechanism."
+        ],
+        [
+          39,
+          "Steam power (passage start page)",
+          "Energy demand",
+          "Factories and transport required increased coal supplies."
+        ],
+        [
+          39,
+          "Textiles (passage start page)",
+          "Cottage industry",
+          "Before mechanisation, workers operated in homes and small workshops."
+        ],
+        [
+          39,
+          "Textiles (passage start page)",
+          "Mechanisation",
+          "The machines reduced the labour required to make cloth."
+        ],
+        [
+          39,
+          "Iron (passage start page)",
+          "Smelting",
+          "The coke-based process improved the quality of the metal."
+        ],
+        [
+          39,
+          "Iron (passage start page)",
+          "Transport infrastructure",
+          "Railway expansion increased demand for iron and steel."
+        ],
+        [
+          39,
+          "Urbanisation (passage start page)",
+          "Living conditions",
+          "Rapid population growth created inadequate sanitation."
+        ],
+        [
+          39,
+          "Transport (passage start page)",
+          "Canals",
+          "Canal transport is mentioned, but expansion of the canal network is not established."
+        ],
+        [
+          39,
+          "Iron (passage start page)",
+          "Cost",
+          "The new technique reduced costs, contradicting the statement."
+        ],
+        [
+          39,
+          "Telegraphy (passage start page)",
+          "Reliability",
+          "Both systems are mentioned without comparing their reliability."
+        ],
+        [
+          39,
+          "Living standards (passage start page)",
+          "Distribution of benefits",
+          "The middle and upper classes benefited more than poor workers."
+        ],
+        [
+          39,
+          "Luddites (passage start page)",
+          "Employment fears",
+          "Experienced workers feared replacement by unskilled machine operators."
+        ],
+        [
+          39,
+          "Luddites (passage start page)",
+          "Public reaction",
+          "The arrests are described, but local people's sympathy is not reported."
+        ],
+        [
+          43,
+          "D (passage start page)",
+          "Stress hormones",
+          "This paragraph describes adrenaline and cortisol and their effects."
+        ],
+        [
+          43,
+          "F (passage start page)",
+          "Stress management",
+          "This paragraph presents practical ways to manage stress."
+        ],
+        [
+          43,
+          "A (passage start page)",
+          "Raducanu",
+          "Raducanu attributed her experience to accumulated excitement and attention."
+        ],
+        [
+          43,
+          "C (passage start page)",
+          "Research findings",
+          "Studies connect challenge and threat responses with performance."
+        ],
+        [
+          43,
+          "F (passage start page)",
+          "Support network",
+          "Psychologists and others can help athletes reinterpret stress."
+        ],
+        [
+          43,
+          "B (passage start page)",
+          "Physical risk",
+          "Potential injury is an example of a demand on athletes."
+        ],
+        [
+          43,
+          "D (passage start page)",
+          "Tennis performance",
+          "Cortisol can negatively affect serving performance."
+        ],
+        [
+          43,
+          "F (passage start page)",
+          "Reinterpretation",
+          "Physiological arousal can be understood as excitement rather than fear."
+        ],
+        [
+          43,
+          "F (passage start page)",
+          "Mental techniques",
+          "Visualisation is one technique recommended for managing stress."
+        ],
+        [
+          43,
+          "A (passage start page)",
+          "Symptoms",
+          "The passage identifies breathing and heart-rate difficulties."
+        ],
+        [
+          43,
+          "A (passage start page)",
+          "Causes",
+          "Raducanu identifies aspects of the tournament atmosphere that contributed to her stress."
+        ],
+        [
+          43,
+          "E (passage start page)",
+          "Severity",
+          "The paragraph explains what influences the intensity of anxiety."
+        ],
+        [
+          43,
+          "E (passage start page)",
+          "Repeated anxiety",
+          "Repeated exposure to anxiety may harm athletes' health."
+        ],
+        [
+          47,
+          "Mirzakhani (passage start page)",
+          "Distinction",
+          "Being the sole female Fields Medal holder at that time made her unique."
+        ],
+        [
+          47,
+          "Mirzakhani (passage start page)",
+          "Childhood interests",
+          "Mathematics initially held little attraction for her."
+        ],
+        [
+          47,
+          "Mirzakhani (passage start page)",
+          "Turning point",
+          "A difficult puzzle stimulated her interest."
+        ],
+        [
+          47,
+          "Mirzakhani (passage start page)",
+          "Persistence",
+          "Her willingness to continue despite obstacles shows determination."
+        ],
+        [
+          47,
+          "Mirzakhani (passage start page)",
+          "Rewards",
+          "Discovering something new gave her satisfaction."
+        ],
+        [
+          47,
+          "Mirzakhani (passage start page)",
+          "Research",
+          "Her groundbreaking work is described as innovative."
+        ],
+        [
+          47,
+          "Giftedness (passage start page)",
+          "Early performance",
+          "Later prizewinners did not necessarily display exceptional ability as children."
+        ],
+        [
+          47,
+          "Einstein (passage start page)",
+          "Early difficulties",
+          "The passage does not attribute his setbacks to a lack of confidence."
+        ],
+        [
+          47,
+          "Giftedness (passage start page)",
+          "Debate",
+          "Whether giftedness is innate remains unresolved."
+        ],
+        [
+          47,
+          "Einstein (passage start page)",
+          "Public perception",
+          "The author does not describe Einstein as upset by public attitudes to his work."
+        ],
+        [
+          47,
+          "Einstein (passage start page)",
+          "Persistence",
+          "He credits spending longer on problems, rather than solving them quickly."
+        ],
+        [
+          47,
+          "Eyre (passage start page)",
+          "Learning attitudes",
+          "Curiosity is the spirit of inquiry that children need to develop."
+        ],
+        [
+          47,
+          "Ericsson (passage start page)",
+          "Practice",
+          "His research emphasises deliberate practice over inherited talent."
+        ],
+        [
+          47,
+          "Disadvantaged pupils (passage start page)",
+          "Adult support",
+          "A supportive adult who values education is the recurring factor."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-19-ielts-academic-reading-test-2/; navigation opens passage start rather than verified exact page."
   },
   "19-3": {
     "vocabulary": {
@@ -43714,7 +44204,252 @@ window.WORDHOP_CAMBRIDGE_STUDY={
       "3": "35417a7bef31addf8b3deffc728b24eb981af070fec14e959be7d9e0cd0ed9c7",
       "4": "98ef35128446791cb9470c97bb2b9475b7e0a4d060f1186c849e296e7639b0a8"
     },
-    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251564796; compared word-level transcript with supplied CAM19 printed audioscripts pp99–119, question options and listening keys pp120/122/124/126. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled."
+    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251564796; compared word-level transcript with supplied CAM19 printed audioscripts pp99–119, question options and listening keys pp120/122/124/126. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled.",
+    "review": {
+      "reading": [
+        [
+          61,
+          "Opening (passage start page)",
+          "Research history",
+          "Shipton's group was the first archaeological team to explore Obi."
+        ],
+        [
+          61,
+          "Kelo excavations (passage start page)",
+          "Shell axes",
+          "Comparable shell axes had already been found elsewhere in the region."
+        ],
+        [
+          61,
+          "Ancient landscape (passage start page)",
+          "Sea level",
+          "Lower ancient sea levels made Obi larger than it is today."
+        ],
+        [
+          61,
+          "Climate (passage start page)",
+          "Regional comparison",
+          "No comparison establishes that Obi was more affected than neighbouring islands."
+        ],
+        [
+          61,
+          "Climate (passage start page)",
+          "Tool materials",
+          "The researchers connect denser rainforest with the introduction of stone axes."
+        ],
+        [
+          61,
+          "Hunting evidence (passage start page)",
+          "Researchers' reaction",
+          "The findings reveal hunting practices, but the team's surprise is not mentioned."
+        ],
+        [
+          61,
+          "Occupation (passage start page)",
+          "Gap",
+          "The shelters were abandoned about 8,000 years ago and occupied again much later."
+        ],
+        [
+          61,
+          "Kelo excavations (passage start page)",
+          "Shelter location",
+          "The rock shelters were located inside caves."
+        ],
+        [
+          61,
+          "Climate change (passage start page)",
+          "New tools",
+          "Stone replaced shell as the material for certain axes."
+        ],
+        [
+          61,
+          "Hunting (passage start page)",
+          "Animal remains",
+          "Animal bones provide evidence of prey."
+        ],
+        [
+          61,
+          "Inter-island travel (passage start page)",
+          "Artefacts",
+          "Similar beads were found on other islands."
+        ],
+        [
+          61,
+          "Later occupation (passage start page)",
+          "Possessions",
+          "The later occupants had pottery and metal objects."
+        ],
+        [
+          61,
+          "Later occupation (passage start page)",
+          "Trade",
+          "The author links the occupation with the historical spice trade."
+        ],
+        [
+          65,
+          "G (passage start page)",
+          "Local benefits",
+          "The paragraph addresses the need for local people to benefit from wetland management."
+        ],
+        [
+          65,
+          "A (passage start page)",
+          "Extent of loss",
+          "The opening gives the proportion of wetlands that have disappeared."
+        ],
+        [
+          65,
+          "H (passage start page)",
+          "Changing attitudes",
+          "The paragraph describes increasing recognition of wetlands' importance."
+        ],
+        [
+          65,
+          "B (passage start page)",
+          "Cultural value",
+          "Religious, historical and archaeological importance are discussed."
+        ],
+        [
+          65,
+          "D (passage start page)",
+          "Carbon balance",
+          "Drained peatlands emit carbon rather than retaining it."
+        ],
+        [
+          65,
+          "D (passage start page)",
+          "Fire risk",
+          "Clearance increases the likelihood of forest fires."
+        ],
+        [
+          65,
+          "D (passage start page)",
+          "Habitat loss",
+          "Replacing peatland forest destroys biological diversity."
+        ],
+        [
+          65,
+          "E (passage start page)",
+          "Drainage channels",
+          "Logging companies excavate ditches that also drain water."
+        ],
+        [
+          65,
+          "E (passage start page)",
+          "Ground level",
+          "Subsidence describes the sinking of the peat surface."
+        ],
+        [
+          65,
+          "McCartney (passage start page)",
+          "Participation",
+          "He emphasises including local communities in decision-making."
+        ],
+        [
+          65,
+          "Silvius (passage start page)",
+          "Government approaches",
+          "He notes differences between national wetland policies."
+        ],
+        [
+          65,
+          "Tickner (passage start page)",
+          "Unintended damage",
+          "He explains that harmful consequences can occur without deliberate intent."
+        ],
+        [
+          65,
+          "Van Eijk (passage start page)",
+          "Restoration",
+          "Simple measures such as planting trees can make a substantial difference."
+        ],
+        [
+          70,
+          "Opening (passage start page)",
+          "Conversation",
+          "The example illustrates communication difficulties for both speakers."
+        ],
+        [
+          70,
+          "Karlsruhe lectures (passage start page)",
+          "Repeated material",
+          "The translator benefits from lecturers presenting similar material each year."
+        ],
+        [
+          70,
+          "Science fiction (passage start page)",
+          "Anticipated technology",
+          "The Babel fish illustrates how long artificial translation had been imagined."
+        ],
+        [
+          70,
+          "Earpieces (passage start page)",
+          "Sharing",
+          "The author regards reluctance to share an earphone with a stranger as understandable."
+        ],
+        [
+          70,
+          "Japan (passage start page)",
+          "Progress",
+          "Rapid development does not mean the systems are yet satisfactory."
+        ],
+        [
+          70,
+          "Simultaneous translation (passage start page)",
+          "Voiceover",
+          "Immediate delivery avoids pauses between speaker and translation."
+        ],
+        [
+          70,
+          "Social awareness (passage start page)",
+          "Etiquette",
+          "Translation systems must respect culturally appropriate forms of address."
+        ],
+        [
+          70,
+          "Local customs (passage start page)",
+          "Language norms",
+          "Local conventions could be maintained without adopting international English habits."
+        ],
+        [
+          70,
+          "Professionals (passage start page)",
+          "Language awareness",
+          "The writer says professionals will not delegate their language awareness to software."
+        ],
+        [
+          70,
+          "Family life (passage start page)",
+          "Uncertain benefit",
+          "The overall effect on family relationships remains uncertain."
+        ],
+        [
+          70,
+          "Immigrant families (passage start page)",
+          "Generational communication",
+          "The potential described is improved communication, not additional difficulty."
+        ],
+        [
+          70,
+          "Lip movements (passage start page)",
+          "Visual mismatch",
+          "A visual limitation is mentioned, but scientists' specific research into it is not."
+        ],
+        [
+          70,
+          "Scientific languages (passage start page)",
+          "English and Latin",
+          "The two languages are compared as common languages, not for translation difficulty."
+        ],
+        [
+          70,
+          "Conclusion (passage start page)",
+          "Practical and social needs",
+          "Translation may reduce practical needs while the social value of shared language remains."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-19-ielts-academic-reading-test-3/; navigation opens passage start rather than verified exact page."
   },
   "19-4": {
     "vocabulary": {
@@ -44692,6 +45427,251 @@ window.WORDHOP_CAMBRIDGE_STUDY={
         "phrase": "New books aren't cheap though, are they? I guess we're lucky we can buy them.",
         "manualVerified": false
       }
-    }
+    },
+    "review": {
+      "reading": [
+        [
+          84,
+          "Opening (passage start page)",
+          "Population decline",
+          "The stated decline affects roughly two thirds of species, not every species."
+        ],
+        [
+          84,
+          "Opening (passage start page)",
+          "Predators",
+          "Birds, bats and other small mammals eat caterpillars."
+        ],
+        [
+          84,
+          "Phenology (passage start page)",
+          "Definition",
+          "Phenology concerns the timing of lifecycle events, not their location."
+        ],
+        [
+          84,
+          "Temperature change (passage start page)",
+          "Lifespan",
+          "Changes in emergence timing are discussed, but reduced lifespan is not established."
+        ],
+        [
+          84,
+          "Research question (passage start page)",
+          "Uncertainty",
+          "The author explicitly says the reasons for these responses are not yet fully understood."
+        ],
+        [
+          84,
+          "Study data (passage start page)",
+          "Observers",
+          "The records were submitted by butterfly enthusiasts."
+        ],
+        [
+          84,
+          "Small Blue (passage start page)",
+          "Group size",
+          "The passage describes colonies containing up to one hundred butterflies."
+        ],
+        [
+          84,
+          "Small Blue (passage start page)",
+          "Emergence",
+          "Some individuals become adult butterflies in early spring."
+        ],
+        [
+          84,
+          "High Brown Fritillary (passage start page)",
+          "Conservation status",
+          "The species is described as particularly endangered."
+        ],
+        [
+          84,
+          "High Brown Fritillary (passage start page)",
+          "Specialisation",
+          "It occupies only a narrow range of habitats."
+        ],
+        [
+          84,
+          "Silver-studded Blue (passage start page)",
+          "Continental populations",
+          "In warm European conditions some single-generation species produce a second generation."
+        ],
+        [
+          84,
+          "White Admiral (passage start page)",
+          "Distribution",
+          "The butterfly is associated with southern England."
+        ],
+        [
+          84,
+          "White Admiral (passage start page)",
+          "Food",
+          "The caterpillar's restricted honeysuckle diet is a possible factor in decline."
+        ],
+        [
+          88,
+          "C (passage start page)",
+          "Electric vehicles",
+          "Increasing demand for battery metals is the relevant transport-industry example."
+        ],
+        [
+          88,
+          "F (passage start page)",
+          "Ocean coverage",
+          "The paragraph gives an approximate percentage of Earth covered by oceans."
+        ],
+        [
+          88,
+          "E (passage start page)",
+          "Hydrothermal vents",
+          "The passage explains how mineral-rich vents form."
+        ],
+        [
+          88,
+          "D (passage start page)",
+          "International rules",
+          "The paragraph discusses unresolved international regulation of seabed exploitation."
+        ],
+        [
+          88,
+          "Johnston (passage start page)",
+          "Land resources",
+          "He argues that exploration should move beyond rapidly diminishing land reserves."
+        ],
+        [
+          88,
+          "Hunter, Aguon and Singh (passage start page)",
+          "Local consequences",
+          "They criticise inadequate consideration of local impacts."
+        ],
+        [
+          88,
+          "Upton (passage start page)",
+          "Medical potential",
+          "He argues that biological resources may offer greater long-term value."
+        ],
+        [
+          88,
+          "Tunnicliffe (passage start page)",
+          "Environmental destruction",
+          "She describes mining as an unprecedented threat to deep-sea ecosystems."
+        ],
+        [
+          88,
+          "Hunter, Aguon and Singh (passage start page)",
+          "Knowledge gap",
+          "They contrast limited seabed knowledge with detailed knowledge of other planetary surfaces."
+        ],
+        [
+          88,
+          "Copley (passage start page)",
+          "Vents",
+          "He identifies hydrothermal vents as habitats scientists want protected from mining."
+        ],
+        [
+          88,
+          "Extraction (passage start page)",
+          "By-products",
+          "Mining companies claim extraction would generate little waste."
+        ],
+        [
+          88,
+          "Extraction (passage start page)",
+          "Equipment",
+          "Existing land-mining machinery can be adapted."
+        ],
+        [
+          88,
+          "Critics (passage start page)",
+          "Uncertainty",
+          "Unknown consequences are why the critics urge caution."
+        ],
+        [
+          92,
+          "Opening (passage start page)",
+          "Common assumption",
+          "The first paragraph presents a widely held view rather than endorsing it."
+        ],
+        [
+          92,
+          "Dawkins (passage start page)",
+          "Historical context",
+          "The book appealed because it reflected the individualistic attitudes of its time."
+        ],
+        [
+          92,
+          "Prehistory (passage start page)",
+          "Resources",
+          "Low population density suggests relatively little competition for available resources."
+        ],
+        [
+          92,
+          "Knauft (passage start page)",
+          "Modern hunter-gatherers",
+          "His findings challenge the idea that selfishness was universal in prehistoric societies."
+        ],
+        [
+          92,
+          "Knauft (passage start page)",
+          "Equality",
+          "Egalitarianism describes the commitment to social equality."
+        ],
+        [
+          92,
+          "Social customs (passage start page)",
+          "Rank",
+          "The customs prevent differences in status from developing."
+        ],
+        [
+          92,
+          "!Kung (passage start page)",
+          "Shared credit",
+          "Credit for hunting success goes to the arrow's owner."
+        ],
+        [
+          92,
+          "!Kung (passage start page)",
+          "Exclusion",
+          "People who act in an excessively domineering manner may be excluded."
+        ],
+        [
+          92,
+          "Women (passage start page)",
+          "Independence",
+          "Women can make their own decisions about work and marriage."
+        ],
+        [
+          92,
+          "Anthropological view (passage start page)",
+          "Historical change",
+          "The author reports the view but does not claim the anthropologists misdated the change."
+        ],
+        [
+          92,
+          "Evolution (passage start page)",
+          "Warlike traits",
+          "The author argues aggression offered little advantage in the stated prehistoric conditions."
+        ],
+        [
+          92,
+          "Evolution (passage start page)",
+          "Cooperation",
+          "Peacefulness and cooperation are presented as natural human characteristics."
+        ],
+        [
+          92,
+          "Modern societies (passage start page)",
+          "Cultural comparison",
+          "The passage does not compare the prevalence of negative traits across modern cultures."
+        ],
+        [
+          92,
+          "Animal research (passage start page)",
+          "Environmental disruption",
+          "Studies link habitat disruption with increased aggression, directly contradicting the statement."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-19-ielts-academic-reading-test-4/; navigation opens passage start rather than verified exact page."
   }
 };
