@@ -36973,7 +36973,252 @@ window.WORDHOP_CAMBRIDGE_STUDY={
         "phrase": "Elephants were routinely knocking down fences around the park.",
         "manualVerified": false
       }
-    }
+    },
+    "review": {
+      "reading": [
+        [
+          16,
+          "Opening (passage start page)",
+          "Rooftop vegetables",
+          "Lettuces are among the crops grown in the vertical tubes."
+        ],
+        [
+          16,
+          "Opening (passage start page)",
+          "Daily output",
+          "At full capacity the farm expects to harvest up to 1,000 kg per day."
+        ],
+        [
+          16,
+          "Opening (passage start page)",
+          "Citywide supply",
+          "The percentage refers to the city's food consumption."
+        ],
+        [
+          16,
+          "Conventional farming (passage start page)",
+          "Chemical treatment",
+          "The comparison identifies pesticides as a conventional production input."
+        ],
+        [
+          16,
+          "Conventional farming (passage start page)",
+          "Distribution",
+          "Conventional varieties must withstand long journeys."
+        ],
+        [
+          16,
+          "Conventional farming (passage start page)",
+          "Revenue distribution",
+          "Growers receive little of the final retail price."
+        ],
+        [
+          16,
+          "Urban farming (passage start page)",
+          "Crop selection",
+          "Taste rather than transport durability determines the varieties."
+        ],
+        [
+          16,
+          "Urban farming (passage start page)",
+          "Different sites",
+          "Both rooftops and underground spaces can be productive."
+        ],
+        [
+          16,
+          "Equipment (passage start page)",
+          "Manufacture",
+          "The equipment's cost and weight are described, but its manufacturing method is not."
+        ],
+        [
+          16,
+          "Energy (passage start page)",
+          "Electricity use",
+          "The method consumes substantially less electricity than comparable systems."
+        ],
+        [
+          16,
+          "Prices (passage start page)",
+          "Organic comparison",
+          "The produce is cheaper than comparable organic produce."
+        ],
+        [
+          16,
+          "Limitations (passage start page)",
+          "Seasonal crops",
+          "Some crops can only be grown during the appropriate season."
+        ],
+        [
+          16,
+          "Limitations (passage start page)",
+          "Beans",
+          "Space requirements are discussed, not the duration of growth."
+        ],
+        [
+          20,
+          "B (passage start page)",
+          "High-grading",
+          "Removing only the best timber leaves undesirable trees behind."
+        ],
+        [
+          20,
+          "A (passage start page)",
+          "Timber value",
+          "A tree's value depends on its characteristics and intended use."
+        ],
+        [
+          20,
+          "C (passage start page)",
+          "Low-use timber",
+          "Wood can be processed into fuel for vehicles."
+        ],
+        [
+          20,
+          "E (passage start page)",
+          "Pests",
+          "The section identifies damaging insects such as beetles and moths."
+        ],
+        [
+          20,
+          "B (passage start page)",
+          "Forest quality",
+          "Poor-quality trees remain after selective removal of valuable trees."
+        ],
+        [
+          20,
+          "E (passage start page)",
+          "Salvage",
+          "Diseased trees can be removed to improve forest health."
+        ],
+        [
+          20,
+          "F (passage start page)",
+          "Shelterwood",
+          "Harvesting occurs in stages separated by years."
+        ],
+        [
+          20,
+          "F (passage start page)",
+          "Regeneration",
+          "The technique produces trees of a similar age."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Dead material",
+          "Removing certain dead material reduces fire risk."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Soil quality",
+          "Decomposing material returns nutrients to the soil."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Wildlife habitat",
+          "Holes in trees shelter wildlife that controls pests."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Food source",
+          "Hawthorn provides food for wildlife."
+        ],
+        [
+          20,
+          "G (passage start page)",
+          "Diversity",
+          "Uncommon trees should be retained to preserve diversity."
+        ],
+        [
+          25,
+          "C (passage start page)",
+          "International standards",
+          "Managing orbital debris requires cooperation between countries."
+        ],
+        [
+          25,
+          "F (passage start page)",
+          "Long-term goal",
+          "Jah argues for keeping space safe and usable for future generations."
+        ],
+        [
+          25,
+          "A (passage start page)",
+          "Satellite collision",
+          "A major collision illustrates the danger of orbital debris."
+        ],
+        [
+          25,
+          "E (passage start page)",
+          "Traffic analogy",
+          "The author compares orbital traffic management with airports."
+        ],
+        [
+          25,
+          "B (passage start page)",
+          "Debris classification",
+          "Objects are characterised by dimensions and shape."
+        ],
+        [
+          25,
+          "C (passage start page)",
+          "Long-term management",
+          "The goal is sustainability rather than simply increasing launches."
+        ],
+        [
+          25,
+          "C (passage start page)",
+          "Residual propellant",
+          "Removing unused fuel reduces a source of danger."
+        ],
+        [
+          25,
+          "C (passage start page)",
+          "Break-up risk",
+          "Residual energy can cause explosions that create more debris."
+        ],
+        [
+          25,
+          "C (passage start page)",
+          "Financial failure",
+          "A bankrupt company may no longer be able to remove its equipment."
+        ],
+        [
+          25,
+          "Sorge (passage start page)",
+          "Precise tracking",
+          "Better positional information enables safer manoeuvres."
+        ],
+        [
+          25,
+          "Jah (passage start page)",
+          "Future access",
+          "Space should remain available for future use."
+        ],
+        [
+          25,
+          "Krag (passage start page)",
+          "Compliance",
+          "Only about half of missions meet the recommended disposal requirement."
+        ],
+        [
+          25,
+          "Jah (passage start page)",
+          "Conflicting records",
+          "Different national databases disagree about orbital positions."
+        ],
+        [
+          25,
+          "Frueh (passage start page)",
+          "Chain reaction",
+          "Repeated collisions could make some orbital regions unusable."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-18-ielts-academic-reading-test-1/; navigation opens passage start rather than verified exact page."
   },
   "18-2": {
     "vocabulary": {
@@ -37960,7 +38205,252 @@ window.WORDHOP_CAMBRIDGE_STUDY={
       "3": "bb92fb5e4674a27d0e10f4f4275dfc75c164a33c24f1d40c216128d6cd3b0b8d",
       "4": "db19084f9e1a00b6f471d98892bcc3fa64dbd5891a6a90a9a262f16efbd10e00"
     },
-    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251639780; compared word-level transcript with supplied CAM18 printed audioscripts pp99–118, question options and listening keys pp119/121/123/125. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled."
+    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251639780; compared word-level transcript with supplied CAM18 printed audioscripts pp99–118, question options and listening keys pp119/121/123/125. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled.",
+    "review": {
+      "reading": [
+        [
+          39,
+          "Early construction (passage start page)",
+          "Digging tools",
+          "Antlers were used to excavate the ground."
+        ],
+        [
+          39,
+          "Early construction (passage start page)",
+          "Pits",
+          "Wooden posts may originally have occupied the holes."
+        ],
+        [
+          39,
+          "Stone transport (passage start page)",
+          "Rollers",
+          "Tree trunks could have been used as rollers."
+        ],
+        [
+          39,
+          "Stone transport (passage start page)",
+          "Hauling",
+          "Oxen may have pulled baskets containing stones."
+        ],
+        [
+          39,
+          "Stone transport (passage start page)",
+          "Natural forces",
+          "One theory attributes the movement to glaciers."
+        ],
+        [
+          39,
+          "Interpretations (passage start page)",
+          "Aubrey",
+          "Aubrey associated the monument with druids."
+        ],
+        [
+          39,
+          "Interpretations (passage start page)",
+          "Human remains",
+          "Burial is a widely accepted function of the site."
+        ],
+        [
+          39,
+          "Interpretations (passage start page)",
+          "Hawkins",
+          "Hawkins proposed an astronomical calendar."
+        ],
+        [
+          39,
+          "Construction (passage start page)",
+          "Sandstone",
+          "Sandstone formed the outer ring and central structures."
+        ],
+        [
+          39,
+          "Construction (passage start page)",
+          "Rearrangement",
+          "The stones were repositioned several times."
+        ],
+        [
+          39,
+          "Druid theory (passage start page)",
+          "Chronology",
+          "The monument existed long before Celtic society emerged."
+        ],
+        [
+          39,
+          "Builders (passage start page)",
+          "Archaeological evidence",
+          "Different artefacts suggest involvement by multiple groups."
+        ],
+        [
+          39,
+          "Calendar theory (passage start page)",
+          "Critics",
+          "The critics' professions are not specified."
+        ],
+        [
+          43,
+          "Opening (passage start page)",
+          "AI capabilities",
+          "The present limits of specialised AI may not last."
+        ],
+        [
+          43,
+          "Intelligence (passage start page)",
+          "Physical constraints",
+          "Machines are not necessarily constrained in the same ways as human brains."
+        ],
+        [
+          43,
+          "Midas analogy (passage start page)",
+          "Goal specification",
+          "An apparently desirable instruction can have disastrous consequences."
+        ],
+        [
+          43,
+          "Ethics (passage start page)",
+          "Human comparison",
+          "Machines may need to behave more ethically than people."
+        ],
+        [
+          43,
+          "Ethics (passage start page)",
+          "Moral reasoning",
+          "Superior reasoning would help machines make sounder ethical decisions."
+        ],
+        [
+          43,
+          "Ethics (passage start page)",
+          "Conflicting values",
+          "Human self-interest and disagreement complicate the choice of moral rules."
+        ],
+        [
+          43,
+          "Fairness (passage start page)",
+          "Community bias",
+          "An impartial machine could restrict preferential treatment of one's own group."
+        ],
+        [
+          43,
+          "Enforcement (passage start page)",
+          "Silicon police",
+          "No numerical estimate of such machines is provided."
+        ],
+        [
+          43,
+          "Autonomy (passage start page)",
+          "Public acceptance",
+          "People are unlikely to welcome losing their freedom to choose."
+        ],
+        [
+          43,
+          "Cooperation (passage start page)",
+          "Self-interest",
+          "Achieving common goals requires restraint of individual interests."
+        ],
+        [
+          43,
+          "Healthcare example (passage start page)",
+          "Allocation",
+          "The example concerns the distribution of NHS resources."
+        ],
+        [
+          43,
+          "Healthcare example (passage start page)",
+          "Professional role",
+          "Senior doctors are the medical decision-makers in the example."
+        ],
+        [
+          43,
+          "Healthcare example (passage start page)",
+          "Autonomy",
+          "Algorithmic allocation could reduce doctors' professional control."
+        ],
+        [
+          48,
+          "Opening (passage start page)",
+          "Reputation",
+          "The anniversary is stated, but the first use of the label genius is not."
+        ],
+        [
+          48,
+          "Historical context (passage start page)",
+          "Mortality",
+          "Plague and climate threats are discussed without the proposed mortality comparison."
+        ],
+        [
+          48,
+          "Historical context (passage start page)",
+          "Crisis",
+          "Both periods require substantial changes to existing practices."
+        ],
+        [
+          48,
+          "Ideal city (passage start page)",
+          "Implementation",
+          "The costly design remained unrealised."
+        ],
+        [
+          48,
+          "Modern relevance (passage start page)",
+          "Climate",
+          "Unsustainable urban development contributes to climate change."
+        ],
+        [
+          48,
+          "Italian examples (passage start page)",
+          "Reception",
+          "No evidence of local opposition is supplied."
+        ],
+        [
+          48,
+          "Manuscripts (passage start page)",
+          "Organisation",
+          "The notes were disordered rather than systematically arranged."
+        ],
+        [
+          48,
+          "City design (passage start page)",
+          "Goods",
+          "The proposed layout would facilitate transport."
+        ],
+        [
+          48,
+          "City design (passage start page)",
+          "Vertical access",
+          "External staircases connected different levels."
+        ],
+        [
+          48,
+          "City design (passage start page)",
+          "Disciplines",
+          "The plans combined architectural and engineering knowledge."
+        ],
+        [
+          48,
+          "Street design (passage start page)",
+          "Proportions",
+          "A rule related street width to building height."
+        ],
+        [
+          48,
+          "Historical models (passage start page)",
+          "Roman influence",
+          "Similar characteristics can be found in Roman urban planning."
+        ],
+        [
+          48,
+          "Modern parallels (passage start page)",
+          "Paris",
+          "Comparable ideas appeared in the rebuilding of Paris."
+        ],
+        [
+          48,
+          "Compact city (passage start page)",
+          "Growth direction",
+          "The proposed compact layout expands vertically instead of spreading outwards."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-18-ielts-academic-reading-test-2/; navigation opens passage start rather than verified exact page."
   },
   "18-3": {
     "vocabulary": {
@@ -38902,7 +39392,252 @@ window.WORDHOP_CAMBRIDGE_STUDY={
       "3": "2bf18ad743182ea392c6fcba570dd6fdbab0ed089bc4cce9d87c151484431b88",
       "4": "10652b58e9ac583d3b5c3503d0a1efa645988bd697d466bb7d9a35ac09b7e0fd"
     },
-    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251639780; compared word-level transcript with supplied CAM18 printed audioscripts pp99–118, question options and listening keys pp119/121/123/125. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled."
+    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251639780; compared word-level transcript with supplied CAM18 printed audioscripts pp99–118, question options and listening keys pp119/121/123/125. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled.",
+    "review": {
+      "reading": [
+        [
+          61,
+          "G (passage start page)",
+          "Industrial by-products",
+          "Fly ash and slag are waste products that can substitute for cement."
+        ],
+        [
+          61,
+          "D (passage start page)",
+          "Building examples",
+          "The section lists several cities with timber buildings."
+        ],
+        [
+          61,
+          "C (passage start page)",
+          "Availability",
+          "Concrete ingredients are inexpensive and widely available."
+        ],
+        [
+          61,
+          "F (passage start page)",
+          "Industry experience",
+          "More construction projects are needed to build confidence."
+        ],
+        [
+          61,
+          "D (passage start page)",
+          "Design professionals",
+          "Architects are increasingly considering timber."
+        ],
+        [
+          61,
+          "E (passage start page)",
+          "Water absorption",
+          "Timber expands when it absorbs moisture."
+        ],
+        [
+          61,
+          "E (passage start page)",
+          "Engineered timber",
+          "Several layers are bonded together."
+        ],
+        [
+          61,
+          "E (passage start page)",
+          "Construction time",
+          "Prefabricated timber can accelerate building work."
+        ],
+        [
+          61,
+          "Surgenor (passage start page)",
+          "Transport impact",
+          "Transport emissions can reduce the environmental advantage."
+        ],
+        [
+          61,
+          "Cheeseman (passage start page)",
+          "Material properties",
+          "Few alternatives reproduce all concrete's useful qualities."
+        ],
+        [
+          61,
+          "Mannstrom (passage start page)",
+          "Demand",
+          "Concern about climate change is increasing interest."
+        ],
+        [
+          61,
+          "Preston and Lehne (passage start page)",
+          "Adoption barriers",
+          "Cost and reluctance to change inhibit adoption."
+        ],
+        [
+          61,
+          "Cheeseman (passage start page)",
+          "Production volume",
+          "The scale of global demand makes substitution difficult."
+        ],
+        [
+          65,
+          "A (passage start page)",
+          "Steam technology",
+          "The opening reviews steam propulsion's established strengths and weaknesses."
+        ],
+        [
+          65,
+          "B (passage start page)",
+          "Competition",
+          "The electric starter strengthened petrol-powered cars' advantage."
+        ],
+        [
+          65,
+          "C (passage start page)",
+          "Press reaction",
+          "A motoring publication praised the improved design."
+        ],
+        [
+          65,
+          "D (passage start page)",
+          "Customer interest",
+          "The Model C attracted advance orders."
+        ],
+        [
+          65,
+          "E (passage start page)",
+          "Reliability",
+          "Customers complained about mechanical problems."
+        ],
+        [
+          65,
+          "F (passage start page)",
+          "Cold-weather test",
+          "The vehicle was tested after standing overnight in freezing conditions."
+        ],
+        [
+          65,
+          "G (passage start page)",
+          "Future possibilities",
+          "New technology might make steam cars practical again."
+        ],
+        [
+          65,
+          "B (passage start page)",
+          "Market history",
+          "Steam cars enjoyed success for only a limited period."
+        ],
+        [
+          65,
+          "C (passage start page)",
+          "Development",
+          "Several prototypes preceded the more competitive design."
+        ],
+        [
+          65,
+          "D (passage start page)",
+          "Financing",
+          "Investment was sought to produce the Model C."
+        ],
+        [
+          65,
+          "F (passage start page)",
+          "Performance",
+          "The test demonstrated a higher top speed."
+        ],
+        [
+          65,
+          "G (passage start page)",
+          "Production volume",
+          "Fewer than fifty vehicles were produced."
+        ],
+        [
+          65,
+          "G (passage start page)",
+          "Regulation",
+          "The design would have to satisfy stringent emissions rules."
+        ],
+        [
+          70,
+          "Opening (passage start page)",
+          "Classroom example",
+          "The teacher adjusts instruction to pupils with different learning needs."
+        ],
+        [
+          70,
+          "Streaming (passage start page)",
+          "Intuitive appeal",
+          "Grouping by ability seems attractive at first glance."
+        ],
+        [
+          70,
+          "Mountain analogy (passage start page)",
+          "Potential",
+          "The strongest pupils failed to achieve everything they could."
+        ],
+        [
+          70,
+          "Scaffolding (passage start page)",
+          "Temporary support",
+          "Support is gradually withdrawn as learners become independent."
+        ],
+        [
+          70,
+          "Research (passage start page)",
+          "Overall attainment",
+          "Evidence of improved attainment from streaming is limited."
+        ],
+        [
+          70,
+          "Research (passage start page)",
+          "Lower sets",
+          "Lower-performing groups experience negative effects."
+        ],
+        [
+          70,
+          "Research (passage start page)",
+          "Social disadvantage",
+          "Disadvantaged pupils are disproportionately affected."
+        ],
+        [
+          70,
+          "Research (passage start page)",
+          "Higher sets",
+          "The highest-performing pupils gain very little."
+        ],
+        [
+          70,
+          "Research (passage start page)",
+          "Teacher expectations",
+          "Grouping can narrow teachers' expectations."
+        ],
+        [
+          70,
+          "Vygotsky (passage start page)",
+          "Learning zones",
+          "The theoretical model appears to support grouping similar learning zones, contrary to the statement."
+        ],
+        [
+          70,
+          "More knowledgeable other (passage start page)",
+          "Teacher uncertainty",
+          "No uncertainty of the stated kind is reported."
+        ],
+        [
+          70,
+          "Peer learning (passage start page)",
+          "Teaching others",
+          "Sharing newly acquired knowledge can create enthusiasm and pride."
+        ],
+        [
+          70,
+          "Conclusion (passage start page)",
+          "Inclusive success",
+          "The author wants many learners to thrive, not merely a select few."
+        ],
+        [
+          70,
+          "Mountain analogy (passage start page)",
+          "Evidence",
+          "The anecdote does not establish a measured classroom outcome."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-18-ielts-academic-reading-test-3/; navigation opens passage start rather than verified exact page."
   },
   "18-4": {
     "vocabulary": {
@@ -39804,7 +40539,252 @@ window.WORDHOP_CAMBRIDGE_STUDY={
       "3": "14098ddf281d65da7e92e33c6277d77ac010daabbbfedabd7572f075846be66c",
       "4": "d23bcba1d6b158974cd1d41115eaad89931875df3a38da16f22f6b3fad4562a9"
     },
-    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251639780; compared word-level transcript with supplied CAM18 printed audioscripts pp99–118, question options and listening keys pp119/121/123/125. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled."
+    "cueProvenance": "Faster-Whisper base.en run 46118053040 artifact 15251639780; compared word-level transcript with supplied CAM18 printed audioscripts pp99–118, question options and listening keys pp119/121/123/125. Source hashes from audit; live audio must match. ASR-based approximate bounds; not human listening verified. Missing speech remains disabled.",
+    "review": {
+      "reading": [
+        [
+          84,
+          "D (passage start page)",
+          "Implementation",
+          "Drainage, safety, planning and maintenance present practical difficulties."
+        ],
+        [
+          84,
+          "C (passage start page)",
+          "Toronto",
+          "Toronto introduced supportive policies in the 1990s."
+        ],
+        [
+          84,
+          "E (passage start page)",
+          "Replication",
+          "Successful projects can inform similar schemes elsewhere."
+        ],
+        [
+          84,
+          "B (passage start page)",
+          "Complementary infrastructure",
+          "Living walls and street trees can help manage urban water."
+        ],
+        [
+          84,
+          "D (passage start page)",
+          "Economic case",
+          "The section discusses financial justification for green roofs."
+        ],
+        [
+          84,
+          "Benefits (passage start page)",
+          "Building costs",
+          "Green roofs can reduce energy costs."
+        ],
+        [
+          84,
+          "Benefits (passage start page)",
+          "Urban agriculture",
+          "Roofs can provide space for food production."
+        ],
+        [
+          84,
+          "Health (passage start page)",
+          "Prescriptions",
+          "Gardening is used as a mental-health intervention."
+        ],
+        [
+          84,
+          "Health (passage start page)",
+          "Physical activity",
+          "The activity may help address obesity."
+        ],
+        [
+          84,
+          "New buildings (passage start page)",
+          "Structural load",
+          "New roofs can be designed to support greater loads."
+        ],
+        [
+          84,
+          "Substrate (passage start page)",
+          "Plant variety",
+          "Deeper soil supports a wider range of plants."
+        ],
+        [
+          84,
+          "Brown roofs (passage start page)",
+          "Habitats",
+          "These roofs can support biodiversity."
+        ],
+        [
+          84,
+          "Renewable energy (passage start page)",
+          "Solar panels",
+          "Green roofs can be combined with electricity-generating panels."
+        ],
+        [
+          88,
+          "Opening (passage start page)",
+          "Historical shift",
+          "The opening describes a change in attitudes towards ability."
+        ],
+        [
+          88,
+          "Mindset theory (passage start page)",
+          "Potential",
+          "A growth mindset encourages the development of ability."
+        ],
+        [
+          88,
+          "Fixed mindset (passage start page)",
+          "Challenge avoidance",
+          "Learners may avoid tasks that could expose weaknesses."
+        ],
+        [
+          88,
+          "Gelman (passage start page)",
+          "Research methods",
+          "Flexible analytical methods raise questions about research rigour."
+        ],
+        [
+          88,
+          "Dweck (passage start page)",
+          "Implementation",
+          "The theory has sometimes been misunderstood and applied incorrectly."
+        ],
+        [
+          88,
+          "Binet (passage start page)",
+          "Ability",
+          "The discussion concerns beliefs about innate intellectual ability."
+        ],
+        [
+          88,
+          "Yeager and Walton (passage start page)",
+          "Interventions",
+          "Subtle approaches can be more appropriate than overt messages."
+        ],
+        [
+          88,
+          "Dweck (passage start page)",
+          "Misinterpretation",
+          "Growth mindset is not simply making pupils feel good."
+        ],
+        [
+          88,
+          "Bates (passage start page)",
+          "Replication",
+          "The replication did not show the expected improvement in grades."
+        ],
+        [
+          88,
+          "Author's judgement (passage start page)",
+          "Response",
+          "The writer approves of Dweck's response to criticism."
+        ],
+        [
+          88,
+          "Achievement (passage start page)",
+          "Direction of effect",
+          "Achievement can strengthen confidence more than confidence strengthens achievement."
+        ],
+        [
+          88,
+          "Publicity (passage start page)",
+          "Media reporting",
+          "No claim about the specified media coverage is made."
+        ],
+        [
+          88,
+          "Intervention (passage start page)",
+          "Backfire",
+          "Direct attempts to change beliefs can be counterproductive."
+        ],
+        [
+          92,
+          "Wegener's lifetime (passage start page)",
+          "Scientific debate",
+          "His continental theory generated controversy while he was alive."
+        ],
+        [
+          92,
+          "Opposing theory (passage start page)",
+          "Publications",
+          "No such publications are identified."
+        ],
+        [
+          92,
+          "Scientific interests (passage start page)",
+          "Range",
+          "Wegener investigated several scientific fields."
+        ],
+        [
+          92,
+          "Modern geology (passage start page)",
+          "Differences",
+          "Current plate tectonics differs substantially from Wegener's proposal."
+        ],
+        [
+          92,
+          "Biographer (passage start page)",
+          "Perspective",
+          "The writer explains how he approached the subject as a biographer."
+        ],
+        [
+          92,
+          "Career (passage start page)",
+          "Atmospheric science",
+          "Atmospheric physics was a principal professional interest."
+        ],
+        [
+          92,
+          "Reputation (passage start page)",
+          "Recognition",
+          "His reputation during his lifetime was relatively modest."
+        ],
+        [
+          92,
+          "Ballooning (passage start page)",
+          "Record",
+          "The balloon flight lasted 52 hours and set a record."
+        ],
+        [
+          92,
+          "Greenland (passage start page)",
+          "Expedition",
+          "The expedition involved significant danger."
+        ],
+        [
+          92,
+          "Scientific circle (passage start page)",
+          "Colleagues",
+          "A relatively small network of scientists surrounded him."
+        ],
+        [
+          92,
+          "Biography (passage start page)",
+          "Reading approach",
+          "The writer recommends reading the biography in its entirety."
+        ],
+        [
+          92,
+          "Career goals (passage start page)",
+          "Influence",
+          "Professional status and influence were not his main objectives."
+        ],
+        [
+          92,
+          "Biographical evidence (passage start page)",
+          "Documentation",
+          "Other scientists left more extensive records, simplifying biography writing."
+        ],
+        [
+          92,
+          "Life course (passage start page)",
+          "Chance",
+          "Plans and unforeseen events both shaped his life."
+        ]
+      ]
+    },
+    "readingEvidenceProvenance": "Original teaching reasoning based on passage and answer key at https://www.ieltsolve.com/cambridge-18-ielts-academic-reading-test-4/; navigation opens passage start rather than verified exact page."
   },
   "19-1": {
     "vocabulary": {
