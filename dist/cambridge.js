@@ -282,14 +282,19 @@
   function persist(test,skill,part,item){return set(toKey(test,skill,part),JSON.stringify(item));}
   function progressCount(test,skill){return ranges[skill].filter((_,i)=>attempt(test,skill,i+1).checked).length;}
   const baseOf=(route)=>'#/ielts/cambridge-ielts/'+route.volume.id+'/'+route.exam.id;
-  const testCode=route=>route.volume.id==='cambridge-ielts-academic-21-2026'?'21-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-20'?'20-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-19'?'19-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-18'?'18-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-17'?'17-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-16'?'16-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-15'?'15-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-14'?'14-'+route.exam.id.replace('test-',''):route.volume.id==='cambridge-ielts-academic-13'?'13-'+route.exam.id.replace('test-',''):route.exam.id.replace('test-','');
+  function testCode(route){
+    const test=route.exam.id.replace('test-','');
+    // Cambridge 12 retains the historical volume id and test numbers 5–8.
+    const volume=route.volume.id.match(/^cambridge-ielts-academic-(1[3-9]|20|21-2026)$/);
+    return volume?volume[1].replace('-2026','')+'-'+test:test;
+  }
   const link=(base,skill,part)=>base+'/'+skill+'/part-'+part;
   const nav=(path,label,klass,selected)=>'<a href="'+esc(path)+'" data-nav="'+esc(path)+'" class="'+klass+(selected?' active':'')+'"'+(selected?' aria-current="page"':'')+'>'+label+'</a>';
   function header(route,crumbs,base,skill){
-    const cam12=route.volume.id==='cambridge-ielts-academic-21'||Boolean(window.WORDHOP_CAMBRIDGE_STUDY?.[testCode(route)]?.vocabulary?.words?.length);
-    const tabs=cam12?[['flashcards','Flashcards'],['practice','Practice'],...skills.map(s=>[s,skillNames[s]])]:skills.map(s=>[s,skillNames[s]]);
+    const hasVocabulary=route.volume.id==='cambridge-ielts-academic-21'||Boolean(window.WORDHOP_CAMBRIDGE_STUDY?.[testCode(route)]?.vocabulary?.words?.length);
+    const tabs=hasVocabulary?[['flashcards','Flashcards'],['practice','Practice'],...skills.map(s=>[s,skillNames[s]])]:skills.map(s=>[s,skillNames[s]]);
     return crumbs+'<div class="unit-heading"><div><h1>'+esc(route.exam.title)+'</h1><p>'+esc(route.volume.title)+' · IELTS Academic</p></div><div class="unit-heading-actions"><span class="unit-badge">40 Listening · 40 Reading</span><button type="button" class="text-button clear-results-button" data-cam-action="clear">Clear saved results</button></div></div>'+
-      '<div class="unit-tabs'+(cam12?' cm-six-skill-tabs':'')+'" role="navigation" aria-label="Exam skills">'+tabs.map(([s,label],i)=>
+      '<div class="unit-tabs'+(hasVocabulary?' cm-six-skill-tabs':'')+'" role="navigation" aria-label="Exam skills">'+tabs.map(([s,label],i)=>
         nav(link(base,s,1),'<span class="step-num">'+(i+1)+'</span>'+label,'unit-tab',s===skill)).join('')+'</div>';
   }
   function partNav(base,test,skill,current){
@@ -303,102 +308,68 @@
       return nav(link(base,skill,p),item,'reading-part-link',p===current);
     }).join('')+'</nav>';
   }
-  function pageRange(route,skill,part){
-    const p=route.exam.pages||{};
-    if(route.volume.id==='cambridge-ielts-academic-21-2026'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+  // Shared, immutable page mappings: constructed once, not on every render.
+  const CAMBRIDGE_PAGE_RANGES={
+    'cambridge-ielts-academic-21-2026': {
         1:{listening:[[10,10],[11,12],[13,14],[15,15]],reading:[[16,19],[20,24],[25,28]]},
         2:{listening:[[32,32],[33,34],[35,36],[37,37]],reading:[[38,41],[42,45],[46,50]]},
         3:{listening:[[54,54],[55,56],[57,58],[59,59]],reading:[[60,63],[64,67],[68,71]]},
         4:{listening:[[75,75],[76,77],[78,79],[80,80]],reading:[[81,84],[85,88],[89,93]]}
-      };
-      if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return [p.writing[0]+part-1,p.writing[0]+part-1];
-      if(skill==='speaking')return p.speaking;
-    }
-    if(route.volume.id==='cambridge-ielts-academic-20'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+    },
+    'cambridge-ielts-academic-20': {
         1:{listening:[[1,1],[1,2],[3,4],[5,5]],reading:[[6,8],[9,12],[13,16]]},
         2:{listening:[[20,20],[21,21],[22,23],[24,25]],reading:[[26,28],[29,32],[33,36]]},
         3:{listening:[[39,39],[40,41],[42,42],[43,44]],reading:[[45,47],[48,51],[52,56]]},
         4:{listening:[[59,59],[60,60],[61,62],[63,64]],reading:[[65,68],[69,72],[73,76]]}
-      };
-      if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return n===4?[77,77]:[p.writing[0]+part-1,p.writing[0]+part-1];
-      if(skill==='speaking')return p.speaking;
-    }
-    if(route.volume.id==='cambridge-ielts-academic-19'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+    },
+    'cambridge-ielts-academic-19': {
         1:{listening:[[10,10],[11,12],[13,14],[15,15]],reading:[[16,19],[20,24],[25,29]]},
         2:{listening:[[33,33],[34,35],[36,37],[38,38]],reading:[[39,42],[43,46],[47,51]]},
         3:{listening:[[55,55],[56,57],[58,59],[60,60]],reading:[[61,64],[65,69],[70,74]]},
         4:{listening:[[78,78],[79,80],[81,82],[83,83]],reading:[[84,87],[88,91],[92,95]]}
-      };
-      if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return [p.writing[0]+part-1,p.writing[0]+part-1];
-      if(skill==='speaking')return p.speaking;
-    }
-    if(route.volume.id==='cambridge-ielts-academic-18'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+    },
+    'cambridge-ielts-academic-18': {
         1:{listening:[[10,10],[11,12],[13,14],[15,15]],reading:[[16,19],[20,24],[25,28]]},
         2:{listening:[[32,33],[34,35],[36,37],[38,38]],reading:[[39,42],[43,47],[48,51]]},
         3:{listening:[[55,55],[56,57],[58,59],[60,60]],reading:[[61,64],[65,69],[70,74]]},
         4:{listening:[[78,78],[79,80],[81,82],[83,83]],reading:[[84,87],[88,91],[92,95]]}
-      };
-      if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return [p.writing[0]+part-1,p.writing[0]+part-1];
-      if(skill==='speaking')return p.speaking;
-    }
-    if(route.volume.id==='cambridge-ielts-academic-17'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+    },
+    'cambridge-ielts-academic-17': {
         1:{listening:[[10,10],[11,12],[13,14],[15,15]],reading:[[16,19],[20,23],[24,27]]},
         2:{listening:[[31,31],[32,33],[34,35],[36,36]],reading:[[37,40],[41,44],[45,49]]},
         3:{listening:[[53,53],[54,55],[56,57],[58,58]],reading:[[59,62],[63,66],[67,71]]},
         4:{listening:[[75,75],[76,77],[78,79],[80,80]],reading:[[81,84],[85,88],[89,92]]}
-      };
-      if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return [p.writing[0]+part-1,p.writing[0]+part-1];
-      if(skill==='speaking')return p.speaking;
-    }
-    if(route.volume.id==='cambridge-ielts-academic-16'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+    },
+    'cambridge-ielts-academic-16': {
         1:{listening:[[10,10],[11,12],[13,14],[15,15]],reading:[[16,19],[20,23],[24,28]]},
         2:{listening:[[32,32],[33,34],[35,36],[37,37]],reading:[[38,41],[42,46],[47,51]]},
         3:{listening:[[55,55],[56,57],[58,59],[60,60]],reading:[[61,64],[65,68],[69,72]]},
         4:{listening:[[76,76],[77,78],[79,80],[81,81]],reading:[[82,85],[86,89],[90,94]]}
-      };
-      if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return [p.writing[0]+part-1,p.writing[0]+part-1];
-      if(skill==='speaking')return p.speaking;
-    }
-    if(route.volume.id==='cambridge-ielts-academic-15'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+    },
+    'cambridge-ielts-academic-15': {
         1:{listening:[[10,10],[11,12],[13,14],[15,15]],reading:[[16,19],[20,23],[24,27]]},
         2:{listening:[[31,31],[32,33],[34,35],[36,36]],reading:[[37,39],[40,43],[44,48]]},
         3:{listening:[[52,53],[54,55],[56,56],[57,57]],reading:[[58,61],[62,65],[66,70]]},
         4:{listening:[[74,74],[75,76],[77,78],[79,79]],reading:[[80,83],[84,87],[88,92]]}
-      };
-      if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return [p.writing[0]+part-1,p.writing[0]+part-1];
-      if(skill==='speaking')return p.speaking;
-    }
-    if(route.volume.id==='cambridge-ielts-academic-14'){
-      const n=Number(route.exam.id.replace('test-',''));
-      const perTest={
+    },
+    'cambridge-ielts-academic-14': {
         1:{listening:[[10,10],[11,12],[13,14],[15,15]],reading:[[16,19],[20,24],[25,28]]},
         2:{listening:[[32,32],[33,34],[35,36],[37,37]],reading:[[38,41],[42,45],[46,49]]},
         3:{listening:[[53,53],[54,55],[56,57],[58,58]],reading:[[59,62],[63,66],[67,71]]},
         4:{listening:[[75,76],[77,78],[79,80],[81,81]],reading:[[82,85],[86,89],[90,93]]}
-      };
+    }
+  };
+  function pageRange(route,skill,part){
+    const p=route.exam.pages||{};
+    const perTest=CAMBRIDGE_PAGE_RANGES[route.volume.id];
+    if(perTest){
+      const n=Number(route.exam.id.replace('test-',''));
       if(skill==='listening'||skill==='reading')return perTest[n]?.[skill]?.[part-1]||p[skill];
-      if(skill==='writing')return [p.writing[0]+part-1,p.writing[0]+part-1];
+      if(skill==='writing'){
+        if(route.volume.id==='cambridge-ielts-academic-20'&&n===4)return [77,77];
+        const first=p.writing[0]+part-1;
+        return [first,first];
+      }
       if(skill==='speaking')return p.speaking;
     }
     if(route.volume.id==='cambridge-ielts-academic-13'){
