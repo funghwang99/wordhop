@@ -41,7 +41,7 @@ assert.equal(volume.mediaRoot,'media/cambridge-ielts-academic-21','Media remains
 assert(volume.tests.every(x=>x.audio?.length===4),'All 16 listening tracks should be linked');
 const cam12Vocab=context.window.WordHopCambridge12Vocabulary;
 assert.equal(Object.keys(cam12Vocab).length,12,'Twelve Cambridge IELTS 12 reading passages');
-assert.equal(Object.values(cam12Vocab).reduce((sum,p)=>sum+p.words.length,0),138,'All 138 words present');
+assert(Object.values(cam12Vocab).reduce((sum,p)=>sum+p.words.length,0) >= 483,'Preserve at least the expanded Cambridge 12 vocabulary');
 for(const [key,p] of Object.entries(cam12Vocab)){
   assert(p.words.length>=10,'Each Cambridge IELTS 12 passage has its vocabulary '+key);
   assert(p.words.every(w=>w.word&&w.definition&&w.example&&!('vietnamese' in w)),'English only '+key);
@@ -156,10 +156,10 @@ for (const exam of volume13.tests) {
   assert.equal(publisher.reading.length,40);
 }
 assert.equal(rendered13,40,'All Cambridge 13 screens should work');
-const cam13ExpectedWords=[35,38,37,37],cam13ExpectedListening=[40,40,40,40];
+const cam13ExpectedWords=[77,85,85,81],cam13ExpectedListening=[40,40,40,40];
 for(let i=0;i<4;i++){
   const n=i+1,code='13-'+n,shared=context.window.WORDHOP_CAMBRIDGE_STUDY[code],exam=volume13.tests[i];
-  assert.equal(shared.vocabulary.words.length,cam13ExpectedWords[i]);
+  assert(shared.vocabulary.words.length>=cam13ExpectedWords[i],'Preserve the expanded Cambridge 13 deck');
   assert.equal(shared.review.reading.filter(Boolean).length,40);
   assert.equal(shared.review.listening.filter(Boolean).length,cam13ExpectedListening[i]);
   assert(shared.vocabulary.words.every(w=>/\((n\.|v\.|adj\.|adv\.)\)$/.test(w.word)&&w.definition&&w.example),'Cam13 vocabulary has valid part-of-speech labels');
@@ -170,7 +170,7 @@ for(let i=0;i<4;i++){
       if(skill==='reading'||skill==='listening')values.set(storageKey,JSON.stringify({answers:{},checked:true}));
       component.render({container:node,route:{volume:volume13,exam,skill,part},header:'<nav class="breadcrumbs">Course</nav>',base});
       assert(node.innerHTML.includes('cm-six-skill-tabs'),'Cam13 six-tab navigation');
-      if(skill==='flashcards')assert(node.innerHTML.includes('cm-flipcard')&&node.innerHTML.includes('data-cam-vocab="speak"')&&node.innerHTML.includes(cam13ExpectedWords[i]+' words'));
+      if(skill==='flashcards')assert(node.innerHTML.includes('cm-flipcard')&&node.innerHTML.includes('data-cam-vocab="speak"')&&node.innerHTML.includes(shared.vocabulary.words.length+' words'));
       if(skill==='practice')assert(['Matching','Multiple choice','Fill in the blanks'].every(label=>node.innerHTML.includes(label)));
       if(skill==='reading'||skill==='listening'){
         assert(node.innerHTML.includes('cam-review-evidence')&&node.innerHTML.includes('lang="en"'),'English source-based explanations');
@@ -231,10 +231,10 @@ for(const exam of volume14.tests){
   }
 }
 assert.equal(rendered14,40);
-const expectedCam14=[36,35,34,31];
+const expectedCam14=[81,75,82,76];
 for(let i=0;i<4;i++){
   const code='14-'+(i+1),shared=context.window.WORDHOP_CAMBRIDGE_STUDY[code],exam=volume14.tests[i];
-  assert.equal(shared.vocabulary.words.length,expectedCam14[i]);
+  assert(shared.vocabulary.words.length>=expectedCam14[i],'Preserve the expanded Cambridge 14 deck');
   assert(shared.vocabulary.words.every(w=>/\((n\.|v\.|adj\.|adv\.)\)$/.test(w.word)&&w.definition&&w.example),'Cam14 vocabulary includes valid part of speech');
   for(const skill of ['flashcards','practice','reading','listening']){
     const base='#/ielts/cambridge-ielts/'+volume14.id+'/'+exam.id;
@@ -243,7 +243,7 @@ for(let i=0;i<4;i++){
       if(skill==='reading'||skill==='listening')values.set(key,JSON.stringify({answers:{},checked:true}));
       component.render({container:node,route:{volume:volume14,exam,skill,part},header:'<nav class="breadcrumbs">Course</nav>',base});
       assert(node.innerHTML.includes('cm-six-skill-tabs'),'Cam14 six-tab navigation');
-      if(skill==='flashcards')assert(node.innerHTML.includes('cm-flipcard')&&node.innerHTML.includes('data-cam-vocab="speak"')&&node.innerHTML.includes(expectedCam14[i]+' words'));
+      if(skill==='flashcards')assert(node.innerHTML.includes('cm-flipcard')&&node.innerHTML.includes('data-cam-vocab="speak"')&&node.innerHTML.includes(shared.vocabulary.words.length+' words'));
       if(skill==='practice')assert(['Matching','Multiple choice','Fill in the blanks'].every(label=>node.innerHTML.includes(label)));
       if(skill==='reading'||skill==='listening'){
         assert.equal(shared.review[skill].length,40);
@@ -601,10 +601,10 @@ for(const test of volume20.tests){
   }
 }
 assert.equal(rendered20,40);
-const expectedCam20=[36,40,44,41],expectedListening20=[37,39,40,40];
+const expectedCam20=[92,92,101,94],expectedListening20=[37,39,40,40];
 for(let i=0;i<4;i++){
   const code='20-'+(i+1),shared=context.window.WORDHOP_CAMBRIDGE_STUDY[code];
-  assert.equal(shared.vocabulary.words.length,expectedCam20[i]);
+  assert(shared.vocabulary.words.length>=expectedCam20[i],'Preserve the expanded Cambridge 20 deck');
   assert.equal(shared.review.reading.length,40);
   assert.equal(shared.review.listening.filter(Boolean).length,expectedListening20[i]);
   assert(shared.vocabulary.words.every(w=>w.word&&w.definition&&w.example));
@@ -613,7 +613,7 @@ for(let i=0;i<4;i++){
     if(skill==='reading'||skill==='listening')values.set('wordhop.cambridge.exam.v2.test-'+code+'.'+skill+'.part-1',JSON.stringify({answers:{},checked:true}));
     component.render({container:node,route:{volume:volume20,exam,skill,part:1},header:'<nav class="breadcrumbs">Course</nav>',base});
     assert(node.innerHTML.includes('cm-six-skill-tabs'),'Shared study data activates all six tabs');
-    if(skill==='flashcards')assert(node.innerHTML.includes('cm-flipcard')&&node.innerHTML.includes('data-cam-vocab="speak"')&&node.innerHTML.includes(expectedCam20[i]+' words'));
+    if(skill==='flashcards')assert(node.innerHTML.includes('cm-flipcard')&&node.innerHTML.includes('data-cam-vocab="speak"')&&node.innerHTML.includes(shared.vocabulary.words.length+' words'));
     if(skill==='practice')assert(['Matching','Multiple choice','Fill in the blanks'].every(label=>node.innerHTML.includes(label)));
     if(skill==='reading'||skill==='listening'){
       assert(node.innerHTML.includes('cam-review-evidence')&&node.innerHTML.includes('lang="en"'),'Source-based English review');
@@ -822,7 +822,9 @@ for(let book=12;book<=21;book++){
     const words=book===12?[1,2,3].flatMap(p=>coverage12Vocab[n+'-'+p]?.words||[]):coverageStudy[key]?.vocabulary?.words||[];
     const unique=new Set(words.map(w=>w.word.toLowerCase().trim())).size;
     const reading=(review?.reading||[]).filter(Boolean).length,listening=(review?.listening||[]).filter(Boolean).length;
-    assert(reading<=40&&listening<=40,'No surplus explanations');
+    assert.equal(reading,40,'All 40 Reading explanations required for '+key);
+    assert(review.reading.every(row=>Array.isArray(row)&&row.length===4&&Number.isInteger(row[0])&&row.slice(1).every(value=>typeof value==='string'&&value.trim())), 'Valid Reading evidence and explanation for '+key);
+    assert(listening<=40,'No surplus Listening explanations');
     coverageRows.push({book,test:n,vocab:unique,reading,listening,complete:unique>0&&reading===40&&listening===40});
   }
 }
