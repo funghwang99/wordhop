@@ -759,6 +759,21 @@ def verify_cambridge_study_audio(catalog):
         out.write('\nwindow.WORDHOP_CAMBRIDGE_STUDY_AUDIO_MATCH=' + json.dumps(matches, separators=(',', ':')) + ';\n')
 
 
+def compact_cambridge_study():
+    """Keep the editable source formatted; publish an equivalent compact payload."""
+    path = OUTPUT / 'cambridge-study.js'
+    prefix = 'window.WORDHOP_CAMBRIDGE_STUDY='
+    source = path.read_text(encoding='utf-8')
+    before, payload = source.split(prefix, 1)
+    study = json.loads(payload.strip().removesuffix(';'))
+    compact = json.dumps(study, ensure_ascii=False, separators=(',', ':'))
+    if json.loads(compact) != study:
+        raise ValueError('Cambridge study data changed during compaction')
+    published = before + prefix + compact + ';\n'
+    path.write_text(published, encoding='utf-8')
+    print(f'Cambridge study payload: {len(source.encode("utf-8")):,} -> {len(published.encode("utf-8")):,} bytes')
+
+
 def build():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
@@ -805,6 +820,7 @@ def build():
     activate_cambridge20_media(catalog)
     activate_cambridge21_2026_media(catalog)
     verify_cambridge_study_audio(catalog)
+    compact_cambridge_study()
     activate_trainer_exam_audio()
     retained_files = set()
     word_count = 0
