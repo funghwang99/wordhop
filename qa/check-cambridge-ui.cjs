@@ -3,6 +3,15 @@ const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
 const assert=require('node:assert/strict');
+const vocabPosSuffix=/\((n\. pl\.|n\. phr\.|v\. phr\.|adj\. phr\.|adv\. phr\.|phr\. v\.|phrasal v\.|phr\.|idiom|n\.|v\.|adj\.|adv\.|prep\.|conj\.)\)\s*$/;
+function checkVocabulary(words,code){
+  for(const {word,definition,example} of words){
+    assert(typeof word==='string'&&word.replace(vocabPosSuffix,'').trim()&&vocabPosSuffix.test(word),
+      code+' has a missing or unsupported part-of-speech label: '+word);
+    assert(typeof definition==='string'&&definition.trim()&&typeof example==='string'&&example.trim(),
+      code+' needs a definition and example: '+word);
+  }
+}
 const root=path.join(__dirname,'..','dist');
 const handlers={};
 const values=new Map();
@@ -162,7 +171,7 @@ for(let i=0;i<4;i++){
   assert(shared.vocabulary.words.length>=cam13ExpectedWords[i],'Preserve the expanded Cambridge 13 deck');
   assert.equal(shared.review.reading.filter(Boolean).length,40);
   assert.equal(shared.review.listening.filter(Boolean).length,cam13ExpectedListening[i]);
-  assert(shared.vocabulary.words.every(w=>/\((n\.|v\.|adj\.|adv\.)\)$/.test(w.word)&&w.definition&&w.example),'Cam13 vocabulary has valid part-of-speech labels');
+  checkVocabulary(shared.vocabulary.words,code);
   for(const skill of ['flashcards','practice','reading','listening']){
     const node={innerHTML:''},base='#/ielts/cambridge-ielts/'+volume13.id+'/'+exam.id;
     for(let part=1;part<=(skill==='reading'?3:skill==='listening'?4:1);part++){
@@ -235,7 +244,7 @@ const expectedCam14=[81,75,82,76];
 for(let i=0;i<4;i++){
   const code='14-'+(i+1),shared=context.window.WORDHOP_CAMBRIDGE_STUDY[code],exam=volume14.tests[i];
   assert(shared.vocabulary.words.length>=expectedCam14[i],'Preserve the expanded Cambridge 14 deck');
-  assert(shared.vocabulary.words.every(w=>/\((n\.|v\.|adj\.|adv\.)\)$/.test(w.word)&&w.definition&&w.example),'Cam14 vocabulary includes valid part of speech');
+  checkVocabulary(shared.vocabulary.words,code);
   for(const skill of ['flashcards','practice','reading','listening']){
     const base='#/ielts/cambridge-ielts/'+volume14.id+'/'+exam.id;
     for(let part=1;part<=(skill==='reading'?3:skill==='listening'?4:1);part++){
@@ -667,7 +676,7 @@ for(const exam of volume.tests){
       assert(!html.includes('aria-label="Flashcards parts"')&&!html.includes('aria-label="Practice parts"')&&!html.includes('class="reading-parts"'),'Vocabulary has no passage selectors');
       assert(html.includes('All three passages combined'),'Combined vocabulary heading');
       if(skill==='flashcards'){
-        const sourcePos=cam12Vocab[testNumber+'-1'].words[0].word.match(/\((n\.|v\.|adj\.|adv\.)\)/)?.[1];
+        const sourcePos=cam12Vocab[testNumber+'-1'].words[0].word.match(vocabPosSuffix)?.[1];
         assert(html.includes('class="flash-pos"')&&(!sourcePos||html.includes('('+sourcePos+')')),'Flashcards show source part of speech');
         assert(html.includes('data-cam-vocab="speak"')&&html.includes('Pronounce '),'Flashcards offer word pronunciation');
       }
@@ -967,7 +976,7 @@ for(const book of [15,16,17,18,19,20,21]){
     const code=book+'-'+exam.id.slice(5),base='#/ielts/cambridge-ielts/'+vol.id+'/'+exam.id;
     const words=context.window.WORDHOP_CAMBRIDGE_STUDY[code]?.vocabulary?.words;
     assert(words?.length>=24,'Vocabulary deck '+code);
-    assert(words.every(w=>/\((n\.|v\.|adj\.|adv\.)\)$/.test(w.word)&&w.definition&&w.example),'English vocabulary data '+code);
+    checkVocabulary(words,code);
     for(const skill of ['listening','reading','writing','speaking','flashcards','practice']){
       const node={innerHTML:''};
       component.render({container:node,route:{volume:vol,exam,skill,part:1},header:'',base});
