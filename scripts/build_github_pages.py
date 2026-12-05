@@ -837,6 +837,32 @@ def publish_basic_listening_unit2():
     print('Published Basic IELTS Listening Unit 2: 41 audio tracks, 41 PDFs, 49 exercise images')
 
 
+def publish_basic_listening_keywords():
+    """Only expose cues against identical audio bytes in the published site."""
+    path = ROOT / '.bil-keywords/published.json'
+    if not path.is_file():
+        print('Basic Listening keyword timestamps not generated')
+        return
+    data = json.loads(path.read_text())
+    verified = {}
+    for track, item in data.items():
+        n = int(track)
+        if not 1 <= n <= 52:
+            continue
+        audio = OUTPUT / f'media/basic-ielts-listening/unit-{1 if n<=11 else 2}/track-{n:02d}.mp3'
+        if not audio.is_file() or hashlib.sha256(audio.read_bytes()).hexdigest() != item['sha256']:
+            continue
+        duration = item['duration']
+        cues = {k: v for k, v in item['cues'].items()
+                if re.fullmatch(r'\d+-\d+', k) and isinstance(v, list) and len(v)==2
+                and all(isinstance(x, (int,float)) for x in v)
+                and 0 <= v[0] < v[1] <= duration and v[1]-v[0] <= 16}
+        verified[track] = {**item, 'cues': cues}
+    with (OUTPUT / 'basic-listening.js').open('a', encoding='utf-8') as out:
+        out.write('\nwindow.WORDHOP_BASIC_LISTENING_KEYWORDS=' + json.dumps(verified, separators=(',', ':')) + ';\n')
+    print(f'Published {sum(len(x["cues"]) for x in verified.values())} original-audio keyword timestamps')
+
+
 def build():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
@@ -844,6 +870,7 @@ def build():
     shutil.copytree(SOURCE, OUTPUT)
     publish_basic_listening_media()
     publish_basic_listening_unit2()
+    publish_basic_listening_keywords()
     # The user-provided source images are packaged as one small GitHub web upload.
     # Extract only the verified Trainer page scans, not the original PDF or training pages.
     trainer_archive = ROOT / 'trainer-original-page-images.zip'
