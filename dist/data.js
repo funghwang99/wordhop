@@ -1,4 +1,4 @@
-window.WQ_CATALOG ={
+window.WQ_CATALOG = {
   "tracks": [
     {
       "id": "pet",
