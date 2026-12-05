@@ -40,6 +40,19 @@ jobs:
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           ffmpeg -version
+      - name: Restore Basic Listening keyword alignment cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            .bil-keywords
+            ~/.cache/huggingface
+          key: bil-keywords-v3-${{ hashFiles('basic_ielts_listening_unit_*.zip', 'scripts/align_basic_listening.py', 'dist/basic-listening.js') }}
+          restore-keys: bil-keywords-v3-
+      - name: Generate original-audio keyword timestamps
+        run: |
+          python3 -m venv /tmp/bil-alignment
+          /tmp/bil-alignment/bin/pip install --quiet 'faster-whisper==1.2.1' 'num2words==0.5.14'
+          /tmp/bil-alignment/bin/python scripts/align_basic_listening.py
       - name: Build static site
         run: python3 -B scripts/build_github_pages.py
       - name: Check project paths and content
