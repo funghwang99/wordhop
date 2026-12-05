@@ -805,12 +805,45 @@ def publish_basic_listening_media():
     print(f'Published Basic IELTS Listening Unit 1: {len(names)} verified media files')
 
 
+def publish_basic_listening_unit2():
+    """Verify all Unit 2 archives before making the exercises available."""
+    parts = [(12, 25), (26, 39), (40, 52)]
+    archives = [(start, end, ROOT / f'basic_ielts_listening_unit_2_{start}_{end}.zip')
+                for start, end in parts]
+    if not all(path.is_file() for _, _, path in archives):
+        print('Basic IELTS Listening Unit 2: waiting for all three media archives')
+        return
+    prefix = 'media/basic-ielts-listening/unit-2/'
+    counts = [1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,2,1,1,2,1,1,1,1,2,2,1,3]
+    for start, end, archive in archives:
+        names = set()
+        for track in range(start, end + 1):
+            code = f'{track:02d}'
+            names.update({f'exercise-{code}.pdf', f'track-{code}.mp3'})
+            names.update(f'exercise-{code}-{i}.webp' for i in range(1, counts[track - 12] + 1))
+        with zipfile.ZipFile(archive) as package:
+            manifest = json.loads(package.read('manifest.json'))
+            if set(manifest) != names or set(package.namelist()) != {prefix + name for name in names} | {'manifest.json'}:
+                raise ValueError(f'Unit 2 media archive has unexpected entries: {archive.name}')
+            for name in sorted(names):
+                payload = package.read(prefix + name)
+                if hashlib.sha256(payload).hexdigest() != manifest[name]:
+                    raise ValueError('Corrupted Unit 2 media: ' + name)
+                target = OUTPUT / prefix / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(payload)
+    with (OUTPUT / 'basic-listening.js').open('a', encoding='utf-8') as out:
+        out.write('\nwindow.WORDHOP_BASIC_LISTENING_UNIT2_MEDIA=true;\n')
+    print('Published Basic IELTS Listening Unit 2: 41 audio tracks, 41 PDFs, 49 exercise images')
+
+
 def build():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     # Publish Trainer Exam Practice; original audio is added only when verified.
     shutil.copytree(SOURCE, OUTPUT)
     publish_basic_listening_media()
+    publish_basic_listening_unit2()
     # The user-provided source images are packaged as one small GitHub web upload.
     # Extract only the verified Trainer page scans, not the original PDF or training pages.
     trainer_archive = ROOT / 'trainer-original-page-images.zip'
