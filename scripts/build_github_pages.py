@@ -864,6 +864,33 @@ def publish_basic_listening_unit3():
     print('Published Basic IELTS Listening Unit 3: 15 audio tracks, 15 PDFs, 20 exercise images')
 
 
+def publish_basic_listening_unit4():
+    archive = ROOT / 'basic_ielts_listening_unit_4_media.zip'
+    if not archive.is_file():
+        print('Basic IELTS Listening Unit 4: waiting for media archive')
+        return
+    prefix = 'media/basic-ielts-listening/unit-4/'
+    counts = [1,1,1,1,1,2,1,2,1,2,2,1,2,1,2,2]
+    names = set()
+    for track, count in zip(range(68,84), counts):
+        names.update({f'track-{track}.mp3', f'exercise-{track}.pdf'})
+        names.update(f'exercise-{track}-{i}.webp' for i in range(1,count+1))
+    with zipfile.ZipFile(archive) as package:
+        manifest = json.loads(package.read('manifest.json'))
+        if set(manifest) != names or set(package.namelist()) != {prefix + name for name in names} | {'manifest.json'}:
+            raise ValueError('Unit 4 media archive contains unexpected entries')
+        for name in sorted(names):
+            payload = package.read(prefix + name)
+            if hashlib.sha256(payload).hexdigest() != manifest[name]:
+                raise ValueError('Corrupted Unit 4 media: ' + name)
+            target = OUTPUT / prefix / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(payload)
+    with (OUTPUT / 'basic-listening.js').open('a', encoding='utf-8') as out:
+        out.write('\nwindow.WORDHOP_BASIC_LISTENING_UNIT4_MEDIA=true;\n')
+    print('Published Basic IELTS Listening Unit 4: 16 audio tracks, 16 PDFs, 23 exercise images')
+
+
 def publish_basic_listening_keywords():
     """Only expose cues against identical audio bytes in the published site."""
     path = ROOT / '.bil-keywords/published.json'
@@ -874,9 +901,9 @@ def publish_basic_listening_keywords():
     verified = {}
     for track, item in data.items():
         n = int(track)
-        if not 1 <= n <= 67:
+        if not 1 <= n <= 83:
             continue
-        audio = OUTPUT / f'media/basic-ielts-listening/unit-{1 if n<=11 else 2 if n<=52 else 3}/track-{n:02d}.mp3'
+        audio = OUTPUT / f'media/basic-ielts-listening/unit-{1 if n<=11 else 2 if n<=52 else 3 if n<=67 else 4}/track-{n:02d}.mp3'
         if not audio.is_file() or hashlib.sha256(audio.read_bytes()).hexdigest() != item['sha256']:
             continue
         duration = item['duration']
@@ -898,6 +925,7 @@ def build():
     publish_basic_listening_media()
     publish_basic_listening_unit2()
     publish_basic_listening_unit3()
+    publish_basic_listening_unit4()
     publish_basic_listening_keywords()
     # The user-provided source images are packaged as one small GitHub web upload.
     # Extract only the verified Trainer page scans, not the original PDF or training pages.
