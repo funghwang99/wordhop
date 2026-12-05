@@ -5,7 +5,6 @@ import hashlib
 import json
 import re
 import subprocess
-import tempfile
 import unicodedata
 from pathlib import Path
 from zipfile import ZipFile
@@ -14,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.bil-keywords'
 OUTPUT = CACHE / 'published.json'
 MODEL = 'base.en'
-VERSION = '3'
+VERSION = '4'
 
 def tokens(text):
     text = unicodedata.normalize('NFKC', text).lower()
@@ -95,6 +94,22 @@ def read_fields():
     code = """const fs=require('fs'),vm=require('vm');let c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync('dist/basic-listening.js','utf8'),c);let m=c.window.WordHopBasicListening;console.log(JSON.stringify([...m.exercises.map((e,i)=>({...e,track:i+1})),...m.units2].map(e=>({track:e.track,fields:e.groups.flatMap((g,i)=>g.fields.map((q,j)=>({id:i+'-'+j,...q})))}))));"""
     return json.loads(subprocess.check_output(['node','-e',code],cwd=ROOT,text=True))
 
+def decode_waveform(data):
+    """Convert the exact source MP3 bytes to mono 16 kHz float32 PCM."""
+    import numpy as np
+    pcm = subprocess.run(
+        ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-i', 'pipe:0',
+         '-vn', '-ac', '1', '-ar', '16000', '-f', 'f32le', 'pipe:1'],
+        input=data, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True,
+        timeout=180
+    ).stdout
+    if not pcm or len(pcm) % 4:
+        raise ValueError('FFmpeg did not return valid float32 audio')
+    waveform = np.frombuffer(pcm, dtype='<f4').astype(np.float32, copy=True)
+    if not np.isfinite(waveform).all():
+        raise ValueError('Non-finite samples in decoded audio')
+    return waveform
+
 def main():
     from faster_whisper import WhisperModel
     CACHE.mkdir(exist_ok=True)
@@ -126,16 +141,19 @@ def main():
                     continue
                 if model is None:
                     model=WhisperModel(MODEL,device='cpu',compute_type='int8',cpu_threads=4)
-                with tempfile.TemporaryDirectory() as tmp:
-                    audio=Path(tmp)/name
-                    audio.write_bytes(data)
-                    segments, info=model.transcribe(str(audio),language='en',word_timestamps=True,beam_size=3,condition_on_previous_text=False,vad_filter=True)
-                    words=[]
-                    for segment in segments:
-                        for word in segment.words or []:
-                            for token in tokens(word.word):
-                                words.append((token,float(word.start),float(word.end),float(word.probability)))
-                    duration=float(info.duration)
+                # Decode with the FFmpeg executable installed by Pages CI.
+                # Passing a float32 waveform bypasses faster-whisper's incompatible
+                # PyAV av.open(metadata_errors=...) file decoder entirely.
+                audio = decode_waveform(data)
+                segments, info = model.transcribe(audio, language='en',
+                    word_timestamps=True, beam_size=3,
+                    condition_on_previous_text=False, vad_filter=True)
+                words = []
+                for segment in segments:
+                    for word in segment.words or []:
+                        for token in tokens(word.word):
+                            words.append((token,float(word.start),float(word.end),float(word.probability)))
+                duration = len(audio) / 16000
                 cues={}
                 for field in entry['fields']:
                     if field.get('manual') or field.get('choices'):
