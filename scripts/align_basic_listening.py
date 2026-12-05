@@ -25,7 +25,7 @@ def forms(answer, track, label):
     answer = str(answer).strip()
     if answer in ('✓', '×'):
         answer = label.split('·')[-1].strip()
-    if track == 50 or (track == 1 and len(answer) == 1):
+    if track == 50 or (track in (1, 60, 64, 67) and len(answer) == 1):
         # Letters in speech cannot reliably be distinguished from ordinary words.
         return []
     if track == 1 and len(answer.split()) > 2:
@@ -91,7 +91,7 @@ def match(words, alternatives, duration):
     return [round(start,2),round(end,2)]
 
 def read_fields():
-    code = """const fs=require('fs'),vm=require('vm');let c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync('dist/basic-listening.js','utf8'),c);let m=c.window.WordHopBasicListening;console.log(JSON.stringify([...m.exercises.map((e,i)=>({...e,track:i+1})),...m.units2].map(e=>({track:e.track,fields:e.groups.flatMap((g,i)=>g.fields.map((q,j)=>({id:i+'-'+j,...q})))}))));"""
+    code = """const fs=require('fs'),vm=require('vm');let c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync('dist/basic-listening.js','utf8'),c);let m=c.window.WordHopBasicListening;console.log(JSON.stringify([...m.exercises.map((e,i)=>({...e,track:i+1})),...m.units2,...m.units3].map(e=>({track:e.track,fields:e.groups.flatMap((g,i)=>g.fields.map((q,j)=>({id:i+'-'+j,...q})))}))));"""
     return json.loads(subprocess.check_output(['node','-e',code],cwd=ROOT,text=True))
 
 def decode_waveform(data):
@@ -116,7 +116,7 @@ def main():
     fields = read_fields()
     model = None
     result = {}
-    packages = [ROOT/'basic_ielts_listening_unit_1_media.zip'] + sorted(ROOT.glob('basic_ielts_listening_unit_2_*.zip'))
+    packages = [ROOT/'basic_ielts_listening_unit_1_media.zip'] + sorted(ROOT.glob('basic_ielts_listening_unit_2_*.zip')) + [ROOT/'basic_ielts_listening_unit_3_media.zip']
     for archive in packages:
         if not archive.is_file():
             continue
@@ -129,7 +129,7 @@ def main():
                 name=f'track-{track:02d}.mp3'
                 if name not in manifest:
                     continue
-                prefix=f'media/basic-ielts-listening/unit-{1 if track<=11 else 2}/'
+                prefix=f'media/basic-ielts-listening/unit-{1 if track<=11 else 2 if track<=52 else 3}/'
                 data=z.read(prefix+name)
                 sha=hashlib.sha256(data).hexdigest()
                 if sha!=manifest[name]:
