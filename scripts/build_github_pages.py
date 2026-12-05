@@ -774,11 +774,43 @@ def compact_cambridge_study():
     print(f'Cambridge study payload: {len(source.encode("utf-8")):,} -> {len(published.encode("utf-8")):,} bytes')
 
 
+def publish_basic_listening_media():
+    """Publish the cropped exercise images/PDFs and matching recordings, if uploaded."""
+    archive = ROOT / 'basic_ielts_listening_unit_1_media.zip'
+    if not archive.is_file():
+        print('Basic IELTS Listening Unit 1: media archive not uploaded')
+        return
+    prefix = 'media/basic-ielts-listening/unit-1/'
+    counts = [1, 1, 1, 1, 2, 1, 3, 1, 1, 2, 1]
+    names = set()
+    for n, count in enumerate(counts, 1):
+        code = f'{n:02d}'
+        names.update({f'exercise-{code}.pdf', f'track-{code}.mp3'})
+        names.update(f'exercise-{code}-{p}.webp' for p in range(1, count + 1))
+    with zipfile.ZipFile(archive) as package:
+        manifest = json.loads(package.read('manifest.json'))
+        if set(manifest) != names:
+            raise ValueError('Basic IELTS Listening media manifest does not match Unit 1')
+        if set(package.namelist()) != {prefix + name for name in names} | {'manifest.json'}:
+            raise ValueError('Unexpected files in Basic IELTS Listening archive')
+        for name in sorted(names):
+            payload = package.read(prefix + name)
+            if hashlib.sha256(payload).hexdigest() != manifest[name]:
+                raise ValueError('Corrupted Basic IELTS Listening file: ' + name)
+            target = OUTPUT / prefix / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(payload)
+    with (OUTPUT / 'basic-listening.js').open('a', encoding='utf-8') as out:
+        out.write('\nwindow.WORDHOP_BASIC_LISTENING_MEDIA=true;\n')
+    print(f'Published Basic IELTS Listening Unit 1: {len(names)} verified media files')
+
+
 def build():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     # Publish Trainer Exam Practice; original audio is added only when verified.
     shutil.copytree(SOURCE, OUTPUT)
+    publish_basic_listening_media()
     # The user-provided source images are packaged as one small GitHub web upload.
     # Extract only the verified Trainer page scans, not the original PDF or training pages.
     trainer_archive = ROOT / 'trainer-original-page-images.zip'
@@ -852,7 +884,7 @@ def build():
     (OUTPUT / 'data.js').write_text(PREFIX + json.dumps(catalog, ensure_ascii=False, separators=(',', ':')) + ';\n')
     gate_game_pages(catalog)
     index = (OUTPUT / 'index.html').read_text()
-    for asset in ['data.js', 'app.js', 'reading.js', 'listening.js', 'student.js', 'writing.js', 'styles.css', 'flappy.js', 'flappy.css', 'trainer.js', 'trainer.css', 'cambridge.js', 'cambridge12-vocabulary.js', 'cambridge12-review.js', 'cambridge-study.js', 'cambridge-keys.js', 'cambridge13-keys.js', 'cambridge14-keys.js', 'cambridge15-keys.js', 'cambridge16-keys.js', 'cambridge17-keys.js', 'cambridge18-keys.js', 'cambridge19-keys.js', 'cambridge20-keys.js', 'cambridge21-keys.js', 'cambridge.css']:
+    for asset in ['data.js', 'app.js', 'reading.js', 'listening.js', 'student.js', 'writing.js', 'styles.css', 'flappy.js', 'flappy.css', 'trainer.js', 'trainer.css', 'cambridge.js', 'cambridge12-vocabulary.js', 'cambridge12-review.js', 'cambridge-study.js', 'cambridge-keys.js', 'cambridge13-keys.js', 'cambridge14-keys.js', 'cambridge15-keys.js', 'cambridge16-keys.js', 'cambridge17-keys.js', 'cambridge18-keys.js', 'cambridge19-keys.js', 'cambridge20-keys.js', 'cambridge21-keys.js', 'cambridge.css', 'basic-listening.js', 'basic-listening.css']:
         version = hashlib.sha256((OUTPUT / asset).read_bytes()).hexdigest()[:12]
         index, count = re.subn(re.escape(asset) + r'\?v=[^"\s<>]+', asset + '?v=' + version, index)
         assert count == 1
