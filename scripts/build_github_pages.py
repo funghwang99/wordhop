@@ -886,8 +886,11 @@ def build():
     index = (OUTPUT / 'index.html').read_text()
     for asset in ['data.js', 'app.js', 'reading.js', 'listening.js', 'student.js', 'writing.js', 'styles.css', 'flappy.js', 'flappy.css', 'trainer.js', 'trainer.css', 'cambridge.js', 'cambridge12-vocabulary.js', 'cambridge12-review.js', 'cambridge-study.js', 'cambridge-keys.js', 'cambridge13-keys.js', 'cambridge14-keys.js', 'cambridge15-keys.js', 'cambridge16-keys.js', 'cambridge17-keys.js', 'cambridge18-keys.js', 'cambridge19-keys.js', 'cambridge20-keys.js', 'cambridge21-keys.js', 'cambridge.css', 'basic-listening.js', 'basic-listening.css']:
         version = hashlib.sha256((OUTPUT / asset).read_bytes()).hexdigest()[:12]
-        index, count = re.subn(re.escape(asset) + r'\?v=[^"\s<>]+', asset + '?v=' + version, index)
-        assert count == 1
+        # Match the complete attribute value, not a suffix of another asset name.
+        pattern = r'((?:src|href)=["\'])' + re.escape(asset) + r'\?v=[^"\s<>]+'
+        index, count = re.subn(pattern, lambda match: match.group(1) + asset + '?v=' + version, index)
+        if count != 1:
+            raise ValueError(f'Expected exactly one versioned reference for {asset}; found {count}')
     (OUTPUT / 'index.html').write_text(index)
     (OUTPUT / '.nojekyll').touch()
     print(f'Built {len(catalog["books"])} books, {len(catalog["units"])} units/tests and {word_count} words in {OUTPUT}')
